@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="5b6fa5f1-c2ac-45a3-8365-ff7ffd4e3e0a">
+  <producedTypes>
+    <objectType typeId="a2cd3c7a-afae-485d-aad3-b05f3d5d0145" valueTypeId="28619623-e5fe-44ac-95f6-23e2d9c22afe"/>
+    <refType typeId="3aa5919e-d243-4eb7-926c-b01d296dd528" valueTypeId="83cff76a-2bae-46ef-a798-3f6749b3ec1b"/>
+    <selectionType typeId="cc4b3fe3-4825-48de-a11f-1c23a7d54077" valueTypeId="4e9459f3-bf36-4b36-b494-e62fb171cd2f"/>
+    <listType typeId="e85172b4-a8f5-4204-93f7-b24bde9e734b" valueTypeId="aa8b0e7e-2d20-4547-8e6a-d5b75fda4af1"/>
+    <managerType typeId="b733b1de-d783-43bc-aba3-6135f230b681" valueTypeId="7170d985-9235-4c40-9aff-4154fa64ab70"/>
+  </producedTypes>
+  <name>НоменклатураНемезида</name>
+  <synonym>
+    <key>ru</key>
+    <value>Номенклатура Немезида</value>
+  </synonym>
+  <comment>Захаров 2025-04-23 66139</comment>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.НоменклатураНемезида.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.НоменклатураНемезида.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>11</codeLength>
+  <descriptionLength>100</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <attributes uuid="7ac2568c-3470-46bf-874a-54b90008b367">
+    <name>GUID</name>
+    <synonym>
+      <key>ru</key>
+      <value>GUID</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>64</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue">
+      <value></value>
+    </fillValue>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:Catalog>

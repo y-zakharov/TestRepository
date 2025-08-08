@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="246a4259-4aed-4261-bd92-7bee8b1d6f7b">
+  <name>Немезида</name>
+  <synonym>
+    <key>ru</key>
+    <value>Немезида</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>Document.РеализацииНемезида</content>
+  <content>Document.КорректировкиРеализацийНемезида</content>
+  <content>Document.ПеремещенияНемезида</content>
+  <content>Document.ПроизводствоБезЗаказаНемезида</content>
+  <content>Document.ПлатежноеПоручениеИсходящееНемезида</content>
+  <content>Document.ПоступленияНемезида</content>
+  <content>Document.ВнутреннееПотреблениеНемезида</content>
+  <content>Document.ДвижениеПродукцииИМатериаловНемезида</content>
+  <content>Document.ОприходованиеИзлишковТоваровНемезида</content>
+  <content>Document.СписаниеНедостачТоваровНемезида</content>
+  <content>Document.СборкаТоваровНемезида</content>
+  <content>Document.СписаниеБДСНемезида</content>
+  <content>Document.ПоступлениеБДСНемезида</content>
+  <content>Document.ОстаткиНоменклатурыПоОрганизациямНемезида</content>
+  <content>Catalog.НоменклатураНемезида</content>
+  <content>Document.ОстаткиНоменклатурыНаСкладахНемезида</content>
+  <parentSubsystem>Subsystem.СверкаДокументов</parentSubsystem>
+</mdclass:Subsystem>

@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f34556e7-b009-49d6-9a07-ce5324ec27cf">
+  <producedTypes>
+    <objectType typeId="bf059c36-c1bf-49f4-8327-51ed77d24e1a" valueTypeId="f5b0d165-b6a6-4ba3-9ac8-b4e6f76fa561"/>
+    <refType typeId="325ca394-a74b-4887-beed-779b7a031fdc" valueTypeId="46c85b8b-ca2e-4a44-80df-9598f2a73ad9"/>
+    <selectionType typeId="aa24e1db-3aa6-42ec-8b1b-27d8c95fcc7e" valueTypeId="194dc111-5abf-43fb-ac1c-e74fc9aa940a"/>
+    <listType typeId="ef05f779-a152-4d5f-a4b6-64f1d6c3e8a8" valueTypeId="c1a985da-830b-4c92-9fa5-260c285aa2ef"/>
+    <managerType typeId="b391c176-1ddb-4783-bcd4-a2c635eb240c" valueTypeId="2d39310a-abea-465e-a8f7-4d6c6c617595"/>
+  </producedTypes>
+  <name>СписаниеБДСНемезида</name>
+  <synonym>
+    <key>ru</key>
+    <value>Списание БДС Немезида</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Document.СписаниеБДСНемезида.StandardAttribute.Number</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <numberType>String</numberType>
+  <numberLength>11</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <autonumbering>true</autonumbering>
+  <postInPrivilegedMode>true</postInPrivilegedMode>
+  <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
+  <attributes uuid="6b97a6a0-e6a3-4a32-9575-ad9c2bd68fb0">
+    <name>GUID</name>
+    <synonym>
+      <key>ru</key>
+      <value>GUID</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>64</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue">
+      <value></value>
+    </fillValue>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="7b7df444-f40f-44a3-9560-76f56875f584">
+    <name>СписаниеБДСПроведен</name>
+    <synonym>
+      <key>ru</key>
+      <value>Списание БДСПроведен</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="5e916d07-2540-4fa1-8828-0ded7e7f15bb">
+    <name>СписаниеБДСПометкаУдаления</name>
+    <synonym>
+      <key>ru</key>
+      <value>Списание БДСПометка удаления</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="b3259e6c-bb2a-46d6-989e-4161f579e939">
+    <name>СписаниеБДСДата</name>
+    <synonym>
+      <key>ru</key>
+      <value>Списание БДСДата</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="78b0e95a-3b4d-4274-8925-f605d1aa9e6d">
+    <name>Сумма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сумма</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="d4963104-9ea8-4587-9c53-f20a329c4f10">
+    <name>Организация</name>
+    <synonym>
+      <key>ru</key>
+      <value>Организация</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Организации</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:Document>

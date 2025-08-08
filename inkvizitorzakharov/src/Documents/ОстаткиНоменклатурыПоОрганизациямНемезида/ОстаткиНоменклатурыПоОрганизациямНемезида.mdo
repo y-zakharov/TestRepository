@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="aa063638-9fb1-4f81-bd73-e2551f3677f5">
+  <producedTypes>
+    <objectType typeId="19cd86bd-373d-4162-bf9e-cefc1c1e3f3b" valueTypeId="c40525e7-88ac-4ca3-a148-0dfb8275e290"/>
+    <refType typeId="854e2547-ef09-490a-ae75-cf57eef819da" valueTypeId="8d0fdc3b-ba02-4cf3-b958-eb6be370748e"/>
+    <selectionType typeId="20bd3577-5301-44e6-b6f6-a1d94fe5ab87" valueTypeId="6cc57c71-1f3a-4ba0-99a2-112cd3e4c04a"/>
+    <listType typeId="05a23d64-2e03-4bb4-a787-19f2acb194c5" valueTypeId="e71ef5e9-fe9a-4d47-b250-f46191d5640b"/>
+    <managerType typeId="949dbc6d-1e8a-4444-b07b-87a7bebf7a91" valueTypeId="42b29140-0d8e-43f6-a006-7cd88c649cc9"/>
+  </producedTypes>
+  <name>ОстаткиНоменклатурыПоОрганизациямНемезида</name>
+  <synonym>
+    <key>ru</key>
+    <value>Остатки номенклатуры по организациям Немезида</value>
+  </synonym>
+  <comment>Захаров 2025-04-23 66139</comment>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Document.ОстаткиНоменклатурыПоОрганизациямНемезида.StandardAttribute.Number</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <numberType>String</numberType>
+  <numberLength>9</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultObjectForm>Document.ОстаткиНоменклатурыПоОрганизациямНемезида.Form.ФормаДокумента</defaultObjectForm>
+  <defaultListForm>Document.ОстаткиНоменклатурыПоОрганизациямНемезида.Form.ФормаСписка</defaultListForm>
+  <registerRecords>InformationRegister.ОстаткиНоменклатурыПоОрганизациямНемезида</registerRecords>
+  <postInPrivilegedMode>true</postInPrivilegedMode>
+  <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
+  <attributes uuid="becff9d4-6df3-42df-986b-40fa7bc9d03d">
+    <name>ПериодВыгрузки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Период выгрузки</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers>
+        <dateFractions>Date</dateFractions>
+      </dateQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="4e75ec89-ec74-434f-b095-6658ec9eddf4">
+    <name>Организация</name>
+    <synonym>
+      <key>ru</key>
+      <value>Организация</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Организации</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <forms uuid="b3bb0760-0c9e-41b4-af8e-be2957a71703">
+    <name>ФормаДокумента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма документа</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="31012ae3-7a63-4354-8637-4272d668fe36">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <tabularSections uuid="5ecf8db5-7c51-4886-9311-c9a5bcf6fdf2">
+    <producedTypes>
+      <objectType typeId="466d3b12-65c4-4d50-a342-3172c5af6463" valueTypeId="583bca0d-9796-4756-807b-a9a36995bf69"/>
+      <rowType typeId="e73eb834-58a9-47f4-8138-d4b98846de4d" valueTypeId="c383d09a-93d2-457f-8501-bf0b19fd0015"/>
+    </producedTypes>
+    <name>Остатки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Остатки</value>
+    </synonym>
+    <standardAttributes>
+      <dataHistory>Use</dataHistory>
+      <name>LineNumber</name>
+      <fillValue xsi:type="core:UndefinedValue"/>
+      <fullTextSearch>Use</fullTextSearch>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+    </standardAttributes>
+    <attributes uuid="a04df3d3-3001-4284-8f20-ecdc4ce03d1b">
+      <name>Номенклатура</name>
+      <synonym>
+        <key>ru</key>
+        <value>Номенклатура</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.НоменклатураНемезида</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="ba7d5392-d6ff-425a-8481-e8ed24ca39ad">
+      <name>КоличествоОстаток</name>
+      <synonym>
+        <key>ru</key>
+        <value>Количество остаток</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>15</precision>
+          <scale>3</scale>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="edd881e2-089a-4da9-826c-8928126da177">
+      <name>Склад</name>
+      <synonym>
+        <key>ru</key>
+        <value>Склад</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.Склады</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+  </tabularSections>
+</mdclass:Document>

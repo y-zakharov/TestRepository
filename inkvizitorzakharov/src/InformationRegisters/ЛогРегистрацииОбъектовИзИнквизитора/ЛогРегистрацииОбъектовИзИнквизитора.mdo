@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a9eb7bb2-0ed1-4033-a11b-36dd01e35506">
+  <producedTypes>
+    <selectionType typeId="03915f90-4f16-4549-9600-76bd0671f5d7" valueTypeId="3b844447-2562-4e11-a87e-87c2f4fd3983"/>
+    <listType typeId="72853788-88c3-4542-93d5-23b973677e98" valueTypeId="986f9afc-4a3e-4699-a9d9-704b06b9e250"/>
+    <managerType typeId="0d52eef3-9727-410b-8905-5aa70846b570" valueTypeId="5e21e5cc-0323-429b-b413-c1eaafd182fd"/>
+    <recordSetType typeId="4eedfd37-2ddf-4776-a58e-0dbbf9ebfd90" valueTypeId="2e69bc7d-010c-4d6e-a8be-0b37d0f0b74d"/>
+    <recordKeyType typeId="7fe5f758-bf4d-4fa5-9f4b-f72d4b31ee0f" valueTypeId="bfba3d86-2644-4fcd-bc1d-55e95a32eb76"/>
+    <recordType typeId="863da674-b817-4045-82e8-458244cd5d8c" valueTypeId="3ca14e77-b5ef-4988-9d75-960a6f6ac68c"/>
+    <recordManagerType typeId="adb0906e-c621-4023-9e99-3adec5822317" valueTypeId="5bc96513-28b3-4348-9c28-5360e030d2fe"/>
+  </producedTypes>
+  <name>ЛогРегистрацииОбъектовИзИнквизитора</name>
+  <synonym>
+    <key>ru</key>
+    <value>Лог регистрации объектов из инквизитора</value>
+  </synonym>
+  <comment>Захаров 2024-08-05 57690</comment>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <informationRegisterPeriodicity>Second</informationRegisterPeriodicity>
+  <mainFilterOnPeriod>true</mainFilterOnPeriod>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <attributes uuid="a05268bd-415d-4c36-8178-7ea10521936d">
+    <name>Ответственный</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ответственный</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Пользователи</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <dimensions uuid="82a8d2d6-e856-4813-b44b-45ac4e6cb76f">
+    <name>GUID</name>
+    <synonym>
+      <key>ru</key>
+      <value>GUID</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>64</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue">
+      <value></value>
+    </fillValue>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="b94feea3-1687-4be1-912c-bfd98de91c09">
+    <name>Источник</name>
+    <synonym>
+      <key>ru</key>
+      <value>Источник</value>
+    </synonym>
+    <type>
+      <types>EnumRef.ИнформационныеБазы</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="c4a89880-4190-4479-ac92-fd15ff0851a0">
+    <name>Приемник</name>
+    <synonym>
+      <key>ru</key>
+      <value>Приемник</value>
+    </synonym>
+    <type>
+      <types>EnumRef.ИнформационныеБазы</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="f2625bfc-c86f-492d-b4a4-31f233ee8419">
+    <name>ТипДокумента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Тип документа</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>60</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue">
+      <value></value>
+    </fillValue>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

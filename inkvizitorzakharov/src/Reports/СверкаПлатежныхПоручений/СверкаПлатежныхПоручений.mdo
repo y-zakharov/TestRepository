@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="8ec37f3b-8f74-4987-aed4-f33531ed81c1">
+  <producedTypes>
+    <objectType typeId="39d20d11-b2a7-4bca-af94-51a44060aa25" valueTypeId="2e9b0ee5-8f46-4022-aef8-3b1bf542a6ae"/>
+    <managerType typeId="92581ac7-af5e-465b-b8ea-3c9944758735" valueTypeId="def1b1f7-cbfa-46ea-bc44-d74ad4de42fa"/>
+  </producedTypes>
+  <name>СверкаПлатежныхПоручений</name>
+  <synonym>
+    <key>ru</key>
+    <value>Сверка платежных поручений</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>CommonForm.ФормаОтчета</defaultForm>
+  <mainDataCompositionSchema>Report.СверкаПлатежныхПоручений.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <defaultSettingsForm>CommonForm.ФормаНастроекОтчета</defaultSettingsForm>
+  <defaultVariantForm>CommonForm.ФормаВариантаОтчета</defaultVariantForm>
+  <variantsStorage>SettingsStorage.ХранилищеВариантовОтчетов</variantsStorage>
+  <templates uuid="d723cfcd-d02b-47d8-8e5e-2343941f68b1">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

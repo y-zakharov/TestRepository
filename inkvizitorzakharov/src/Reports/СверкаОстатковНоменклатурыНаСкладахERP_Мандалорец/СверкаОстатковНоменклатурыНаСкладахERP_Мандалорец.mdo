@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="fc046372-2454-43a7-945e-391a26318843">
+  <producedTypes>
+    <objectType typeId="7d33fa49-6d73-4cc0-921f-1a7915471690" valueTypeId="dbccc78b-9ef9-453d-bc82-57c469239857"/>
+    <managerType typeId="86a49df2-4128-486f-9b21-a1493603cd60" valueTypeId="f3f05b75-555d-4e13-9ef6-d83560e05173"/>
+  </producedTypes>
+  <name>СверкаОстатковНоменклатурыНаСкладахERP_Мандалорец</name>
+  <synonym>
+    <key>ru</key>
+    <value>Сверка остатков номенклатуры на складах ERP - Мандалорец</value>
+  </synonym>
+  <comment>Захаров 2025-06-05 66138</comment>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>CommonForm.ФормаОтчета</defaultForm>
+  <mainDataCompositionSchema>Report.СверкаОстатковНоменклатурыНаСкладахERP_Мандалорец.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <defaultSettingsForm>CommonForm.ФормаНастроекОтчета</defaultSettingsForm>
+  <defaultVariantForm>CommonForm.ФормаВариантаОтчета</defaultVariantForm>
+  <variantsStorage>SettingsStorage.ХранилищеВариантовОтчетов</variantsStorage>
+  <templates uuid="03ebc81c-c3a3-416d-876e-c30c826bac69">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

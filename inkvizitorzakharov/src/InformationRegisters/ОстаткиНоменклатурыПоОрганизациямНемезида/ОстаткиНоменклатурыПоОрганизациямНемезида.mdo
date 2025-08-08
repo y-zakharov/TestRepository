@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="63882b70-5008-494c-b12f-233efd78c14e">
+  <producedTypes>
+    <selectionType typeId="12da6850-4cd2-4f87-a78c-5de32d510bce" valueTypeId="5bec2725-5350-49c2-9448-0d51e7d66855"/>
+    <listType typeId="807d7c4b-ec7a-4ea6-a0af-09417707f501" valueTypeId="6344f9da-4da3-4907-aee4-86dfddce90ef"/>
+    <managerType typeId="536fa8f0-4b88-480e-b365-33b149caec9e" valueTypeId="6dd1478d-31ba-4937-85e9-f406ae04fdf1"/>
+    <recordSetType typeId="6ebbf9b9-a909-422e-8344-c85f0b3a31f1" valueTypeId="f6d92705-aef5-4484-968c-e381c1ef23cf"/>
+    <recordKeyType typeId="79a9ef5d-bb1a-48a3-aefc-fc1238235806" valueTypeId="71acac6c-335b-4d5c-86e5-9ef745e02e12"/>
+    <recordType typeId="68f37c89-a278-46c2-92bd-eee79e2d9eb4" valueTypeId="e4aa0334-7f2f-4d55-b0b9-f296a1ed300f"/>
+    <recordManagerType typeId="e1b3ed17-206c-49a1-bfb4-4e3b58fe6b0d" valueTypeId="e8079be2-8704-4b30-9146-045c857f25ee"/>
+  </producedTypes>
+  <name>ОстаткиНоменклатурыПоОрганизациямНемезида</name>
+  <synonym>
+    <key>ru</key>
+    <value>Остатки номенклатуры по организациям Немезида</value>
+  </synonym>
+  <comment>Захаров 2025-04-23 66139</comment>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <informationRegisterPeriodicity>Day</informationRegisterPeriodicity>
+  <writeMode>RecorderSubordinate</writeMode>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="66b6d5b2-f2e4-4e0c-9bd7-4ce32b49e265">
+    <name>КоличествоОстаток</name>
+    <synonym>
+      <key>ru</key>
+      <value>Количество остаток</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>3</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="d6bd5b00-5906-4d6d-8650-b91cd364b85f">
+    <name>Организация</name>
+    <synonym>
+      <key>ru</key>
+      <value>Организация</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Организации</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="83a37cc8-8d15-479e-b711-100bcfab4ee0">
+    <name>Номенклатура</name>
+    <synonym>
+      <key>ru</key>
+      <value>Номенклатура</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.НоменклатураНемезида</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="f4efdc3a-98ff-416d-8dd0-e985c2ccacd5">
+    <name>Склад</name>
+    <synonym>
+      <key>ru</key>
+      <value>Склад</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Склады</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

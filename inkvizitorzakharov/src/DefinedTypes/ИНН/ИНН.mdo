@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DefinedType xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c4bf6b14-d410-4aed-a0b7-f428a09ed440">
+  <producedTypes>
+    <containerType typeId="f8f486bd-e7f2-4764-80c6-3d9f42d9310b" valueTypeId="ea4ba438-4641-497a-b984-5dabff15f3a1"/>
+  </producedTypes>
+  <name>ИНН</name>
+  <synonym>
+    <key>ru</key>
+    <value>ИНН</value>
+  </synonym>
+  <type>
+    <types>String</types>
+    <stringQualifiers>
+      <length>12</length>
+    </stringQualifiers>
+  </type>
+</mdclass:DefinedType>

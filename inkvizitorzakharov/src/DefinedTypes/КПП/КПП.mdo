@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DefinedType xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="27c4fa66-e69b-44bb-83f0-4d7e747cc568">
+  <producedTypes>
+    <containerType typeId="f9ab7f30-d175-4e85-baa9-f03ce642898e" valueTypeId="b77f5ee5-1880-414e-abc0-9918245cfe3d"/>
+  </producedTypes>
+  <name>КПП</name>
+  <synonym>
+    <key>ru</key>
+    <value>КПП</value>
+  </synonym>
+  <type>
+    <types>String</types>
+    <stringQualifiers>
+      <length>9</length>
+    </stringQualifiers>
+  </type>
+</mdclass:DefinedType>

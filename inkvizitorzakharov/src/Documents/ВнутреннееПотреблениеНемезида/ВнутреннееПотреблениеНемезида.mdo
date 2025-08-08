@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="0605600e-83e4-4d08-bea4-8ea3bc45b0d2">
+  <producedTypes>
+    <objectType typeId="6562aa57-7381-47c2-ab43-4ba207407461" valueTypeId="bdc41e8f-0ed7-455b-8e6a-f728d8a66500"/>
+    <refType typeId="d46950be-2150-4856-ad63-178e576d9a83" valueTypeId="09e89759-78b8-418b-895c-e8f19c37d87d"/>
+    <selectionType typeId="a8a27617-544e-45d0-a492-ff9bc83df998" valueTypeId="afb2d509-0c6d-41c5-99ae-27318115b0b8"/>
+    <listType typeId="42b86108-c547-4907-bda2-a2beabbc859c" valueTypeId="b0b5e07a-2fce-49a9-93fb-69a093d97942"/>
+    <managerType typeId="ceaf73e1-9b6e-47e0-a308-49d3e56e2ac8" valueTypeId="683323e4-b0e7-4a88-8dee-9497675af5dd"/>
+  </producedTypes>
+  <name>ВнутреннееПотреблениеНемезида</name>
+  <synonym>
+    <key>ru</key>
+    <value>Внутреннее потребление немезида</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Document.ВнутреннееПотреблениеНемезида.StandardAttribute.Number</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <numberType>String</numberType>
+  <numberLength>11</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <autonumbering>true</autonumbering>
+  <defaultObjectForm>Document.ВнутреннееПотреблениеНемезида.Form.ФормаДокумента</defaultObjectForm>
+  <defaultListForm>Document.ВнутреннееПотреблениеНемезида.Form.ФормаСписка</defaultListForm>
+  <postInPrivilegedMode>true</postInPrivilegedMode>
+  <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
+  <attributes uuid="47f361f1-03d6-4b53-b9fc-6d4de2ca45d6">
+    <name>GUID</name>
+    <synonym>
+      <key>ru</key>
+      <value>GUID</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>64</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue">
+      <value></value>
+    </fillValue>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="a95e8443-ecfb-4e2e-a3a0-b49bdfc07cb5">
+    <name>ВнутреннееПотреблениеПроведен</name>
+    <synonym>
+      <key>ru</key>
+      <value>Внутреннее потребление проведен</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="769bbfd7-e4c5-4717-8876-5d0b93eb854c">
+    <name>ВнутреннееПотреблениеПометкаУдаления</name>
+    <synonym>
+      <key>ru</key>
+      <value>Внутреннее потребление пометка удаления</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="f97a854e-7eee-408d-b064-92eaf8402665">
+    <name>ВнутреннееПотреблениеДата</name>
+    <synonym>
+      <key>ru</key>
+      <value>Внутреннее потребление дата</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="9b4cc8a4-a60e-4455-a5eb-6d36e2ec8926">
+    <name>Склад</name>
+    <synonym>
+      <key>ru</key>
+      <value>Склад</value>
+    </synonym>
+    <comment>(Общ)</comment>
+    <type>
+      <types>CatalogRef.Склады</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="8dd4b29d-7396-4f19-b6f3-ce091fe08f3b">
+    <name>КоличествоВТабличнойЧасти</name>
+    <synonym>
+      <key>ru</key>
+      <value>Количество в табличной части</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>3</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="eb30bc22-125f-49b3-b01d-2fabceff11b0">
+    <name>КоличествоВДвижениях</name>
+    <synonym>
+      <key>ru</key>
+      <value>Количество в движениях</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>3</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="25205853-3454-461a-8603-8851d4f9cd1c">
+    <name>СозданиеВЕРП</name>
+    <synonym>
+      <key>ru</key>
+      <value>Создание в ЕРП</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <forms uuid="1d13e39d-6015-461e-9960-197a8ca21dbb">
+    <name>ФормаДокумента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма документа</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="b3b77c40-eac3-42ae-86ce-c813ead0269a">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <tabularSections uuid="e0dfdca3-afc1-4436-bea1-8198e660a7a5">
+    <producedTypes>
+      <objectType typeId="72a988d3-9853-4a2f-9cf4-025918aa36a4" valueTypeId="5df90ec8-6a76-450b-973f-f1a139c4b188"/>
+      <rowType typeId="ee70e19d-5cf5-44ac-a907-5678559dfabc" valueTypeId="b89bbafa-fb80-41ba-bb1e-7d2821a6e61f"/>
+    </producedTypes>
+    <name>Товары</name>
+    <synonym>
+      <key>ru</key>
+      <value>Товары</value>
+    </synonym>
+    <standardAttributes>
+      <dataHistory>Use</dataHistory>
+      <name>LineNumber</name>
+      <fillValue xsi:type="core:UndefinedValue"/>
+      <fullTextSearch>Use</fullTextSearch>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+    </standardAttributes>
+    <attributes uuid="e61a471c-bbbf-4062-9f4e-874cdfe7dbb7">
+      <name>Номенклатура</name>
+      <synonym>
+        <key>ru</key>
+        <value>Номенклатура</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.Номенклатура</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="ffc390f7-7c28-4874-bf04-16c3de9c6f17">
+      <name>Количество</name>
+      <synonym>
+        <key>ru</key>
+        <value>Количество</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>15</precision>
+          <scale>3</scale>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+  </tabularSections>
+</mdclass:Document>

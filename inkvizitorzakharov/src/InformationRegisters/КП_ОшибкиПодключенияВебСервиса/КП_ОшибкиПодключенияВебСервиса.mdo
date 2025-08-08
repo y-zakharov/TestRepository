@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="257ef727-c850-4529-a9f2-dc79a839e47a">
+  <producedTypes>
+    <selectionType typeId="b16c7367-8bc6-448d-907b-157c969ab3bb" valueTypeId="437efdb9-c628-4a11-9968-245e3e58ffae"/>
+    <listType typeId="ab789e6b-e8a8-4ad4-8d49-2a4133b5b536" valueTypeId="8d75fe54-3c5b-4f60-8160-dd4b059a81eb"/>
+    <managerType typeId="f7dac143-35e0-406f-8e76-11a7b8efc74f" valueTypeId="827a1875-18f3-4b28-a6e9-ca3d26710149"/>
+    <recordSetType typeId="0f9a2fa2-06ff-49b5-b6f9-6195c09bbb27" valueTypeId="401a6991-b4ca-4baf-b172-8bf939111e02"/>
+    <recordKeyType typeId="d892dcab-c627-4637-9dff-dbaf3aa5eb24" valueTypeId="eba29118-0935-47cc-bf3e-cbdc77a13897"/>
+    <recordType typeId="343a9820-2835-40f7-97b0-167af4b517b2" valueTypeId="52c42ad2-0de2-476d-af95-c39bd9989b23"/>
+    <recordManagerType typeId="9a00d3dd-1f90-4e0a-9050-cd63fc104ccc" valueTypeId="283721e8-c89a-425b-a0b9-1b87f28ca602"/>
+  </producedTypes>
+  <name>КП_ОшибкиПодключенияВебСервиса</name>
+  <synonym>
+    <key>ru</key>
+    <value>Ошибки подключения веб сервиса</value>
+  </synonym>
+  <comment>Кузьминых 69965 24.07.2025</comment>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <informationRegisterPeriodicity>Second</informationRegisterPeriodicity>
+  <mainFilterOnPeriod>true</mainFilterOnPeriod>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="7d86fd04-d362-4fd3-861a-92ca0271cb82">
+    <name>ОписаниеОшибки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Описание ошибки</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>120</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue">
+      <value></value>
+    </fillValue>
+  </resources>
+  <dimensions uuid="c555cc56-8f06-459b-b0a7-e78a6bf5c9a5">
+    <name>ДатаОшибки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата ошибки</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers>
+        <dateFractions>Date</dateFractions>
+      </dateQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="0f1018f6-e5ca-4495-8451-c6b7fc634b0a">
+    <name>НаименованиеБазы</name>
+    <synonym>
+      <key>ru</key>
+      <value>Наименование базы</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>20</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue">
+      <value></value>
+    </fillValue>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="1ddc2c85-b020-47ea-8b90-b243a79af35e">
+    <name>ВебСервис</name>
+    <synonym>
+      <key>ru</key>
+      <value>Веб сервис</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>20</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue">
+      <value></value>
+    </fillValue>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="0c34435c-ab60-40e0-a2c8-136af620524c">
+    <name>ГуидОшибки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Гуид ошибки</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>40</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue">
+      <value></value>
+    </fillValue>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

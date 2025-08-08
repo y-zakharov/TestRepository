@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:WebService xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="462811d6-fcc3-4e47-9382-3538fb31d4f0">
+  <name>SGNExchange</name>
+  <synonym>
+    <key>ru</key>
+    <value>SGNExchange</value>
+  </synonym>
+  <namespace>http://www.SGNExchange.ru</namespace>
+  <xdtoPackages xsi:type="core:StringValue">
+    <value>http://v8.1c.ru/8.1/data/core</value>
+  </xdtoPackages>
+  <descriptorFileName>SGNExchange.1cws</descriptorFileName>
+  <reuseSessions>AutoUse</reuseSessions>
+  <sessionMaxAge>20</sessionMaxAge>
+  <operations uuid="1669cbb5-d3cb-4f2a-a927-eabd8e8d5513">
+    <name>ExecuteExchange</name>
+    <synonym>
+      <key>ru</key>
+      <value>Выполнить обмен данными</value>
+    </synonym>
+    <xdtoReturningValueType>
+      <name>integer</name>
+      <nsUri>http://www.w3.org/2001/XMLSchema</nsUri>
+    </xdtoReturningValueType>
+    <nillable>true</nillable>
+    <procedureName>ExecuteExchange</procedureName>
+    <dataLockControlMode>Managed</dataLockControlMode>
+    <parameters uuid="6594a114-536a-4fd2-80b7-0007b35a21a2">
+      <name>DataXML</name>
+      <synonym>
+        <key>ru</key>
+        <value>Данные в формате XML</value>
+      </synonym>
+      <xdtoValueType>
+        <name>ValueStorage</name>
+        <nsUri>http://v8.1c.ru/8.1/data/core</nsUri>
+      </xdtoValueType>
+    </parameters>
+    <parameters uuid="cd6e1b8e-1b7e-4138-ba60-2a405b86ae0a">
+      <name>NameOfEvent</name>
+      <synonym>
+        <key>ru</key>
+        <value>Имя события</value>
+      </synonym>
+      <xdtoValueType>
+        <name>string</name>
+        <nsUri>http://www.w3.org/2001/XMLSchema</nsUri>
+      </xdtoValueType>
+    </parameters>
+    <parameters uuid="b6eb1b5c-ff2f-4d84-a057-150d7c81a724">
+      <name>FictitiousObjects</name>
+      <synonym>
+        <key>ru</key>
+        <value>Fictitious objects</value>
+      </synonym>
+      <xdtoValueType>
+        <name>string</name>
+        <nsUri>http://www.w3.org/2001/XMLSchema</nsUri>
+      </xdtoValueType>
+      <nillable>true</nillable>
+      <transferDirection>InOut</transferDirection>
+    </parameters>
+    <parameters uuid="980efeff-029d-4389-aee5-234954734a2c">
+      <name>UploadedDocuments</name>
+      <synonym>
+        <key>ru</key>
+        <value>Uploaded documents</value>
+      </synonym>
+      <xdtoValueType>
+        <name>string</name>
+        <nsUri>http://www.w3.org/2001/XMLSchema</nsUri>
+      </xdtoValueType>
+      <nillable>true</nillable>
+      <transferDirection>InOut</transferDirection>
+    </parameters>
+    <parameters uuid="752604f1-5fb4-4881-99b8-8d864b61ce4a">
+      <name>ErrorMessage</name>
+      <synonym>
+        <key>ru</key>
+        <value>Текст ошибки</value>
+      </synonym>
+      <xdtoValueType>
+        <name>string</name>
+        <nsUri>http://www.w3.org/2001/XMLSchema</nsUri>
+      </xdtoValueType>
+      <nillable>true</nillable>
+      <transferDirection>InOut</transferDirection>
+    </parameters>
+  </operations>
+  <operations uuid="82be8702-afec-41e8-aa1d-b52382910d99">
+    <name>DeleteObject</name>
+    <synonym>
+      <key>ru</key>
+      <value>Delete object</value>
+    </synonym>
+    <xdtoReturningValueType>
+      <name>boolean</name>
+      <nsUri>http://www.w3.org/2001/XMLSchema</nsUri>
+    </xdtoReturningValueType>
+    <nillable>true</nillable>
+    <procedureName>DeleteObject</procedureName>
+    <dataLockControlMode>Managed</dataLockControlMode>
+    <parameters uuid="494275a7-ea72-4d73-95ab-2d9917bd3c9d">
+      <name>TypeOf</name>
+      <synonym>
+        <key>ru</key>
+        <value>Type of</value>
+      </synonym>
+      <xdtoValueType>
+        <name>string</name>
+        <nsUri>http://www.w3.org/2001/XMLSchema</nsUri>
+      </xdtoValueType>
+    </parameters>
+    <parameters uuid="a5b1f510-6b5f-42fc-96b0-10108ead449f">
+      <name>UUID</name>
+      <synonym>
+        <key>ru</key>
+        <value>UUID</value>
+      </synonym>
+      <xdtoValueType>
+        <name>string</name>
+        <nsUri>http://www.w3.org/2001/XMLSchema</nsUri>
+      </xdtoValueType>
+    </parameters>
+    <parameters uuid="763678fb-cd57-43f4-bea0-5932931d549c">
+      <name>ErrorMessage</name>
+      <synonym>
+        <key>ru</key>
+        <value>Текст ошибки</value>
+      </synonym>
+      <xdtoValueType>
+        <name>string</name>
+        <nsUri>http://www.w3.org/2001/XMLSchema</nsUri>
+      </xdtoValueType>
+      <nillable>true</nillable>
+      <transferDirection>InOut</transferDirection>
+    </parameters>
+  </operations>
+  <operations uuid="88f7b202-aef0-4db7-a112-ef796a415af8">
+    <name>PostingDocuments</name>
+    <synonym>
+      <key>ru</key>
+      <value>Posting documents</value>
+    </synonym>
+    <xdtoReturningValueType>
+      <name>boolean</name>
+      <nsUri>http://www.w3.org/2001/XMLSchema</nsUri>
+    </xdtoReturningValueType>
+    <nillable>true</nillable>
+    <procedureName>PostingDocuments</procedureName>
+    <dataLockControlMode>Managed</dataLockControlMode>
+    <parameters uuid="856254f9-973c-405a-83b9-2c387ae23b95">
+      <name>UploadedDocuments</name>
+      <synonym>
+        <key>ru</key>
+        <value>Uploaded documents</value>
+      </synonym>
+      <xdtoValueType>
+        <name>string</name>
+        <nsUri>http://www.w3.org/2001/XMLSchema</nsUri>
+      </xdtoValueType>
+      <nillable>true</nillable>
+      <transferDirection>InOut</transferDirection>
+    </parameters>
+    <parameters uuid="f5fe351f-0ce2-4df7-8269-f918b8f8079c">
+      <name>ErrorMessage</name>
+      <synonym>
+        <key>ru</key>
+        <value>Текст ошибки</value>
+      </synonym>
+      <xdtoValueType>
+        <name>string</name>
+        <nsUri>http://www.w3.org/2001/XMLSchema</nsUri>
+      </xdtoValueType>
+      <nillable>true</nillable>
+      <transferDirection>InOut</transferDirection>
+    </parameters>
+  </operations>
+  <operations uuid="ffdfb852-81fd-4a25-8bb7-e55a1da0a68b">
+    <name>DeferredPostingDocuments</name>
+    <synonym>
+      <key>ru</key>
+      <value>Deferred posting documents</value>
+    </synonym>
+    <xdtoReturningValueType>
+      <name>boolean</name>
+      <nsUri>http://www.w3.org/2001/XMLSchema</nsUri>
+    </xdtoReturningValueType>
+    <nillable>true</nillable>
+    <procedureName>DeferredPostingDocuments</procedureName>
+    <dataLockControlMode>Managed</dataLockControlMode>
+    <parameters uuid="269d2d15-b9af-4578-8b28-3a0b638cc414">
+      <name>UploadedDocuments</name>
+      <synonym>
+        <key>ru</key>
+        <value>Uploaded documents</value>
+      </synonym>
+      <xdtoValueType>
+        <name>string</name>
+        <nsUri>http://www.w3.org/2001/XMLSchema</nsUri>
+      </xdtoValueType>
+      <nillable>true</nillable>
+      <transferDirection>InOut</transferDirection>
+    </parameters>
+    <parameters uuid="220511ba-0deb-44b4-901d-e71575d731f9">
+      <name>ErrorMessage</name>
+      <synonym>
+        <key>ru</key>
+        <value>Текст ошибки</value>
+      </synonym>
+      <xdtoValueType>
+        <name>string</name>
+        <nsUri>http://www.w3.org/2001/XMLSchema</nsUri>
+      </xdtoValueType>
+      <nillable>true</nillable>
+      <transferDirection>InOut</transferDirection>
+    </parameters>
+  </operations>
+</mdclass:WebService>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:EventSubscription xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="51433a6b-4625-4bb5-b314-188c7117bff4">
+  <name>КракенПередЗаписьюДокументы</name>
+  <synonym>
+    <key>ru</key>
+    <value>КракенПередЗаписьюДокументы ( Сиб гурман )</value>
+  </synonym>
+  <source>
+    <types>DefinedType.КракенДокументыОбъектыКИнтеграции</types>
+  </source>
+  <event>BeforeWrite</event>
+  <handler>CommonModule.КракенЯдроСервер.КракенПередЗаписьюДокументыПередЗаписью</handler>
+</mdclass:EventSubscription>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f273b50c-7676-4ca0-a7f6-3b4573f64b03">
+  <producedTypes>
+    <objectType typeId="dfeb469d-212c-4e5a-847f-4119ad3c7f39" valueTypeId="7f571c04-c662-4210-a586-47d753a3a6b0"/>
+    <refType typeId="74ecda9a-3ae8-4e16-ba99-3d06a1ec0bd3" valueTypeId="c690ad34-bcf6-4146-bcb4-c77bc5a14818"/>
+    <selectionType typeId="521fdd86-7119-4693-8fd8-958c4dd19f2c" valueTypeId="642634e8-8a71-40f7-8644-11989222e47c"/>
+    <listType typeId="ca126b48-2e8e-4708-b0a8-7606876ba74e" valueTypeId="7257493b-9b36-48a9-b30d-f8e8881ffa08"/>
+    <managerType typeId="74da3e30-600b-42eb-8cf5-91e755d73aa1" valueTypeId="a1444800-f3d3-44c5-8f09-f523d1c2bbb2"/>
+  </producedTypes>
+  <name>ПодразделенияАндромеды</name>
+  <synonym>
+    <key>ru</key>
+    <value>Подразделения андромеды</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.ПодразделенияАндромеды.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.ПодразделенияАндромеды.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>128</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:Catalog>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="3db762c4-04e2-4ebe-ac67-1f52e59d558b">
+  <name>СверкаПроизводства</name>
+  <synonym>
+    <key>ru</key>
+    <value>Сверка производства</value>
+  </synonym>
+</mdclass:Role>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="7261df39-f33b-458f-97dd-f67fa93f9845">
+  <name>КП_КракенКШД</name>
+  <synonym>
+    <key>ru</key>
+    <value>Кракен шина данных ( Сиб гурман )</value>
+  </synonym>
+  <comment>Версия 1.0</comment>
+  <includeHelpInContents>true</includeHelpInContents>
+  <content>Catalog.КракенНаправленияИнтеграции</content>
+  <content>Catalog.КракенИнтеграции</content>
+  <content>CommonModule.КракенЯдроСервер</content>
+  <content>DefinedType.КракенДокументыСсылкиКИнтеграции</content>
+  <content>DefinedType.КракенДокументыОбъектыКИнтеграции</content>
+  <content>InformationRegister.КракенИсходящиеПакеты</content>
+  <content>EventSubscription.КракенПередЗаписьюДокументы</content>
+  <content>EventSubscription.КракенЧтениеИзменений</content>
+  <content>IntegrationService.КракенСервисИквизитор</content>
+</mdclass:Subsystem>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:ExternalDataSource xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="210511d0-0125-48d0-aac4-29be6d04a9f9">
+  <producedTypes>
+    <managerType typeId="d829b7c9-97f7-4712-aa67-642a26950102" valueTypeId="2276c7c6-6c1a-4198-a551-3b34fbdeb789"/>
+    <tablesManagerType typeId="88b94ecc-939b-417b-937c-a7879077dd0e" valueTypeId="82725347-7cc3-42ff-b59b-2290bf894fa6"/>
+    <cubesManagerType typeId="042b27c3-7ff4-4f6c-a221-f1e4fceffa84" valueTypeId="87ef8af0-751e-4aba-a2ee-a62b90bb725d"/>
+  </producedTypes>
+  <name>reports</name>
+  <synonym>
+    <key>ru</key>
+    <value>Reports</value>
+  </synonym>
+  <tables>ExternalDataSource.reports.Table.db_owner_sales_in_closed_periods</tables>
+</mdclass:ExternalDataSource>

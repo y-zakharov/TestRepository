@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="981797ce-0e10-4444-bc22-962392bea601">
+  <producedTypes>
+    <objectType typeId="75dcb306-1342-4c0e-90bd-acc14c77765b" valueTypeId="9dea2849-0893-4af8-b334-2a13ffea38f7"/>
+    <managerType typeId="956ae233-c5af-41dc-a18c-b08b3a25aacf" valueTypeId="a228bd13-160d-48c3-91e9-06802e72a9f5"/>
+  </producedTypes>
+  <name>СверкаТребованийНакладныхПоНоменклатурно</name>
+  <synonym>
+    <key>ru</key>
+    <value>Сверка требований накладных по номенклатурно</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <mainDataCompositionSchema>Report.СверкаТребованийНакладныхПоНоменклатурно.Template.ОсновнаяСхемаКомпоновкиДанных1</mainDataCompositionSchema>
+  <templates uuid="86f50ff0-5d68-42dd-a593-0112106527b0">
+    <name>ОсновнаяСхемаКомпоновкиДанных1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных1</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

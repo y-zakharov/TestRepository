@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="03dac5fe-91fa-4439-bea4-73a1f03c4667">
+  <producedTypes>
+    <objectType typeId="fc8f8a62-a51a-4e53-bf4c-20f1b2d39546" valueTypeId="7d4b4845-0190-42ca-afbf-d25b84cbb7d1"/>
+    <managerType typeId="b63562b6-5d3a-42ef-8b3d-5571a4dd326e" valueTypeId="5737726d-8868-4baf-b5e2-0968a2c6478f"/>
+  </producedTypes>
+  <name>СверкаСписанийТоваров</name>
+  <synonym>
+    <key>ru</key>
+    <value>Сверка списаний товаров</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>CommonForm.ФормаОтчета</defaultForm>
+  <mainDataCompositionSchema>Report.СверкаСписанийТоваров.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <defaultSettingsForm>CommonForm.ФормаНастроекОтчета</defaultSettingsForm>
+  <defaultVariantForm>CommonForm.ФормаВариантаОтчета</defaultVariantForm>
+  <variantsStorage>SettingsStorage.ХранилищеВариантовОтчетов</variantsStorage>
+  <templates uuid="f1c24de2-736a-4b28-8780-7e0d221e317c">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

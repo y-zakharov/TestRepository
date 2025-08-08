@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="0293623c-94cd-44b8-85cd-59869a898ec4">
+  <producedTypes>
+    <objectType typeId="674ca0ba-e4ea-4f55-954f-591dff1d82c6" valueTypeId="2e2b2c70-1101-4262-88de-1d260c4e4c6e"/>
+    <managerType typeId="f0a79d7d-0d19-47b9-9480-c952f8979c44" valueTypeId="73cc58d5-3937-4321-9ee6-17ddaa32b21b"/>
+  </producedTypes>
+  <name>СверкаРеализацийУТ_ЕРП</name>
+  <synonym>
+    <key>ru</key>
+    <value>Сверка реализаций УТ-ЕРП</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>CommonForm.ФормаОтчета</defaultForm>
+  <mainDataCompositionSchema>Report.СверкаРеализацийУТ_ЕРП.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <defaultSettingsForm>CommonForm.ФормаНастроекОтчета</defaultSettingsForm>
+  <defaultVariantForm>CommonForm.ФормаВариантаОтчета</defaultVariantForm>
+  <variantsStorage>SettingsStorage.ХранилищеВариантовОтчетов</variantsStorage>
+  <templates uuid="c8c2ba16-023b-46d9-ba9d-7ad922996520">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

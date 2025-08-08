@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DefinedType xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="5272fad2-e837-40c9-bac7-b73034494b4c">
+  <producedTypes>
+    <containerType typeId="e20fa86b-4d1f-481c-aa8f-573d36b5504c" valueTypeId="6be60c13-064c-4b6c-a857-254201d9344f"/>
+  </producedTypes>
+  <name>КракенДокументыОбъектыКИнтеграции</name>
+  <synonym>
+    <key>ru</key>
+    <value>Кракен документы объекты к интеграции ( Сиб гурман )</value>
+  </synonym>
+  <type>
+    <types>DocumentObject.РеализацииНемезида</types>
+  </type>
+</mdclass:DefinedType>

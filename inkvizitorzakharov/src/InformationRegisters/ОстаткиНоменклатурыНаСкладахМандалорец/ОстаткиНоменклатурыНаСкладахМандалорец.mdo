@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ed5e1a4e-f0de-4376-bf73-4f55f5b4ee47">
+  <producedTypes>
+    <selectionType typeId="074f9dbd-da04-4196-8b35-7b293d8f5546" valueTypeId="42e29504-0350-44b4-8072-420260844d89"/>
+    <listType typeId="dc58eb37-f935-4b43-aa19-098c9ecbde12" valueTypeId="7ec5647c-af10-4f08-bcee-ab40bfbe25e4"/>
+    <managerType typeId="b84d2273-9de8-496a-803d-2a6a53fd1fc3" valueTypeId="dff78024-988d-4fd8-8c40-a9ece28f9078"/>
+    <recordSetType typeId="52a0095b-4d50-4726-8d01-03c9700c9afa" valueTypeId="d7cb33cd-7ac4-4610-b161-b0ce6eeff817"/>
+    <recordKeyType typeId="d7a96af6-6ba0-44f0-8bff-940ab0513374" valueTypeId="4edbea75-f660-4ae6-ac81-57592886ca96"/>
+    <recordType typeId="d77c68ed-69a5-44ea-9b92-16909da76a75" valueTypeId="9d6c4607-a05f-47df-ac2d-7c15cf7f913c"/>
+    <recordManagerType typeId="301d0a72-4438-4376-8084-87e804b5b2b3" valueTypeId="39ead340-5e10-49a7-96fe-2c9963fa4ec8"/>
+  </producedTypes>
+  <name>ОстаткиНоменклатурыНаСкладахМандалорец</name>
+  <synonym>
+    <key>ru</key>
+    <value>Остатки номенклатуры на складах Мандалорец</value>
+  </synonym>
+  <comment>Захаров 2025-04-23 66138</comment>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <informationRegisterPeriodicity>Day</informationRegisterPeriodicity>
+  <writeMode>RecorderSubordinate</writeMode>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="076aac69-abf9-4964-9761-fe3fda67f3a7">
+    <name>КоличествоОстаток</name>
+    <synonym>
+      <key>ru</key>
+      <value>Количество остаток</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>3</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="c7972f23-6025-4956-8562-32e90c08d109">
+    <name>Склад</name>
+    <synonym>
+      <key>ru</key>
+      <value>Склад</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Склады</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="164b1685-14bc-4e37-88eb-bda20acd865c">
+    <name>Номенклатура</name>
+    <synonym>
+      <key>ru</key>
+      <value>Номенклатура</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.НоменклатураМандалорец</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

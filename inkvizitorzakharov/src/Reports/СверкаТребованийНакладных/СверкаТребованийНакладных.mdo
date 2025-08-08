@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="16fb9ef1-e226-4ed7-94a3-c4783c46e463">
+  <producedTypes>
+    <objectType typeId="29d45258-ab30-4c6f-bad0-d1afef538bb6" valueTypeId="105c4ef8-5d13-4a3d-b3ba-99bf9e396555"/>
+    <managerType typeId="bc408eb7-31f9-4df2-a644-c3fff2df74a2" valueTypeId="dd6e2020-14b7-4334-bcb3-0b03559b8c9a"/>
+  </producedTypes>
+  <name>СверкаТребованийНакладных</name>
+  <synonym>
+    <key>ru</key>
+    <value>Сверка требований накладных</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>CommonForm.ФормаОтчета</defaultForm>
+  <mainDataCompositionSchema>Report.СверкаТребованийНакладных.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <defaultSettingsForm>CommonForm.ФормаНастроекОтчета</defaultSettingsForm>
+  <defaultVariantForm>CommonForm.ФормаВариантаОтчета</defaultVariantForm>
+  <variantsStorage>SettingsStorage.ХранилищеВариантовОтчетов</variantsStorage>
+  <templates uuid="b8d18c17-5c5b-45f1-82c2-2016f661ac9a">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:ScheduledJob xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c875aeba-2c03-4cc6-8cd8-8d53deb6b22e">
+  <name>РегистрацияРеализацийСРасхождениями</name>
+  <synonym>
+    <key>ru</key>
+    <value>РегистрацияРеализацийСРасхождениями</value>
+  </synonym>
+  <methodName>CommonModule.КП_РегламентныеЗадания.РегистрацияРеализацийСРасхождениями</methodName>
+  <description>РегистрацияРеализацийСРасхождениями</description>
+  <key>РегистрацияРеализацийСРасхождениями</key>
+  <predefined>true</predefined>
+  <restartIntervalOnFailure>10</restartIntervalOnFailure>
+</mdclass:ScheduledJob>

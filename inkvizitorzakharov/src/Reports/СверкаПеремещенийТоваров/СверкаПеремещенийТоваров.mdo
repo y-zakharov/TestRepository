@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f0137aa2-bea4-436c-a000-eb692cba6182">
+  <producedTypes>
+    <objectType typeId="0a6b5aab-b77c-41a1-b230-cf93caecadb7" valueTypeId="4c515e9b-902b-4915-b588-359c0dc44935"/>
+    <managerType typeId="e4da7e0f-640b-47c5-8282-094ec4996960" valueTypeId="73eb589a-840c-43b1-9cd9-f77062d904d2"/>
+  </producedTypes>
+  <name>СверкаПеремещенийТоваров</name>
+  <synonym>
+    <key>ru</key>
+    <value>Сверка перемещений товаров</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <mainDataCompositionSchema>Report.СверкаПеремещенийТоваров.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <variantsStorage>SettingsStorage.ХранилищеВариантовОтчетов</variantsStorage>
+  <templates uuid="213dfa7f-f4d9-45b5-8134-588656e92fa4">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

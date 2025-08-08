@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="4740b3f1-b5f9-45da-b3c5-7db5d1f3b2d9">
+  <producedTypes>
+    <objectType typeId="ff31260d-217f-4b5e-b4de-8f3000d8c0f1" valueTypeId="e6e6f520-ea4b-406a-8df0-958047b4c5a5"/>
+    <refType typeId="99136b69-55db-41ca-9829-f2d1dc6ed168" valueTypeId="4e0ca597-b772-4eeb-b176-486c11ce68a0"/>
+    <selectionType typeId="b02d706a-fc9b-4d27-bb31-52f8e31bfc77" valueTypeId="3475a33a-c9ea-4ae1-a90e-763216ac426a"/>
+    <listType typeId="3bbfd268-2068-42dc-b5fb-60d226b71b13" valueTypeId="04a43684-0f7e-46e5-8b6c-d84170a51c69"/>
+    <managerType typeId="2dc12696-1137-4743-847f-5c21b9adf3b3" valueTypeId="60d4452b-b7f6-4d01-9173-fa425521dd9d"/>
+  </producedTypes>
+  <name>Склады</name>
+  <synonym>
+    <key>ru</key>
+    <value>Склады</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.Склады.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.Склады.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>50</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <defaultObjectForm>Catalog.Склады.Form.ФормаЭлемента</defaultObjectForm>
+  <attributes uuid="b50222a1-9d23-43af-8d8d-48cf3c638652">
+    <name>GUID</name>
+    <synonym>
+      <key>ru</key>
+      <value>GUID</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>64</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue">
+      <value></value>
+    </fillValue>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="a91703c0-0d3c-4ff5-94fb-37b8547bb66d">
+    <name>ПередаватьВГермес</name>
+    <synonym>
+      <key>ru</key>
+      <value>Передавать в гермес</value>
+    </synonym>
+    <comment>//гпа 2023-04-18 42461</comment>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <forms uuid="548d765e-bde7-4027-ba68-26dba31628cb">
+    <name>ФормаЭлемента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма элемента</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:Catalog>

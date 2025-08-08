@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cmi:CommandInterface xmlns:cmi="http://g5.1c.ru/v8/dt/cmi">
+  <subsystemsOrder>
+    <subsystems>Subsystem.СверкаДокументов.Subsystem.Гермес</subsystems>
+    <subsystems>Subsystem.СверкаДокументов.Subsystem.Мандалорец</subsystems>
+    <subsystems>Subsystem.СверкаДокументов.Subsystem.Немезида</subsystems>
+    <subsystems>Subsystem.СверкаДокументов.Subsystem.НСИ</subsystems>
+  </subsystemsOrder>
+</cmi:CommandInterface>

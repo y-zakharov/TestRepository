@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="319858d7-6f89-41bb-b5dc-7d7da7c17521">
+  <name>Гермес</name>
+  <synonym>
+    <key>ru</key>
+    <value>Гермес</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>Document.ПеремещенияГермес</content>
+  <content>Document.ТрансферЦенГермес</content>
+  <content>Document.КорректировкиРеализацийГермес</content>
+  <content>Document.РеализацииГермес</content>
+  <content>Document.ПоступленияГермес</content>
+  <parentSubsystem>Subsystem.СверкаДокументов</parentSubsystem>
+</mdclass:Subsystem>

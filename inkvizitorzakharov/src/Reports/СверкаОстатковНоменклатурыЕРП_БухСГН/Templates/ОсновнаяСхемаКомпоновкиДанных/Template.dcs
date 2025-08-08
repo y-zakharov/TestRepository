@@ -1,0 +1,231 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DataCompositionSchema xmlns="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcscom="http://v8.1c.ru/8.1/data-composition-system/common" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<dataSource>
+		<name>ИсточникДанных1</name>
+		<dataSourceType>Local</dataSourceType>
+	</dataSource>
+	<dataSet xsi:type="DataSetQuery">
+		<name>НаборДанных1</name>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>КоличествоОстатокERP</dataPath>
+			<field>КоличествоОстатокERP</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Количество остаток ERP</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>НоменклатураGUID</dataPath>
+			<field>НоменклатураGUID</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>НоменклатураERP</dataPath>
+			<field>НоменклатураERP</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Номенклатура ERP</v8:content>
+				</v8:item>
+			</title>
+			<role>
+				<dcscom:dimension>true</dcscom:dimension>
+			</role>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>НоменклатураБухСГН</dataPath>
+			<field>НоменклатураБухСГН</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Номенклатура бух СГН</v8:content>
+				</v8:item>
+			</title>
+			<role>
+				<dcscom:dimension>true</dcscom:dimension>
+			</role>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>КоличествоОстатокБухСГН</dataPath>
+			<field>КоличествоОстатокБухСГН</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Количество остаток бух СГН</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Отклонение</dataPath>
+			<field>Отклонение</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отклонение</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<dataSource>ИсточникДанных1</dataSource>
+		<query>ВЫБРАТЬ
+	ОстаткиНоменклатурыПоОрганизациямНемезидаСрезПоследних.Номенклатура.GUID КАК НоменклатураGUID,
+	ОстаткиНоменклатурыПоОрганизациямНемезидаСрезПоследних.Номенклатура КАК НоменклатураERP,
+	ЕСТЬNULL(ОстаткиНоменклатурыПоОрганизациямНемезидаСрезПоследних.КоличествоОстаток, 0) КАК КоличествоОстатокERP,
+	"" КАК СчетЕРП,
+	ЗНАЧЕНИЕ(Справочник.НоменклатураБухСГН.ПустаяСсылка) КАК НоменклатураБухСГН,
+	0 КАК КоличествоОстатокБухСГН,
+	"" КАК СчетБухСГН
+ПОМЕСТИТЬ ВТ_ПромежуточныеДанные
+ИЗ
+	РегистрСведений.ОстаткиНоменклатурыПоОрганизациямНемезида.СрезПоследних(&amp;ПериодСреза, ) КАК ОстаткиНоменклатурыПоОрганизациямНемезидаСрезПоследних
+
+ОБЪЕДИНИТЬ ВСЕ
+
+ВЫБРАТЬ
+	ОстаткиНоменклатурыПоОрганизациямБухгалтерияСГНСрезПоследних.Номенклатура.GUID,
+	ЗНАЧЕНИЕ(Справочник.НоменклатураНемезида.ПустаяСсылка),
+	0,
+	"",
+	ОстаткиНоменклатурыПоОрганизациямБухгалтерияСГНСрезПоследних.Номенклатура,
+	ЕСТЬNULL(ОстаткиНоменклатурыПоОрганизациямБухгалтерияСГНСрезПоследних.КоличествоОстаток, 0),
+	ОстаткиНоменклатурыПоОрганизациямБухгалтерияСГНСрезПоследних.Счет
+ИЗ
+	РегистрСведений.ОстаткиНоменклатурыПоОрганизациямБухгалтерияСГН.СрезПоследних(&amp;ПериодСреза, ) КАК ОстаткиНоменклатурыПоОрганизациямБухгалтерияСГНСрезПоследних
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	ВТ_ПромежуточныеДанные.НоменклатураGUID КАК НоменклатураGUID,
+	МАКСИМУМ(ВТ_ПромежуточныеДанные.НоменклатураERP) КАК НоменклатураERP,
+	СУММА(ВТ_ПромежуточныеДанные.КоличествоОстатокERP) КАК КоличествоОстатокERP,
+	МАКСИМУМ(ВТ_ПромежуточныеДанные.НоменклатураБухСГН) КАК НоменклатураБухСГН,
+	СУММА(ВТ_ПромежуточныеДанные.КоличествоОстатокБухСГН) КАК КоличествоОстатокБухСГН
+ПОМЕСТИТЬ ВТ_СгруппированныеДанные
+ИЗ
+	ВТ_ПромежуточныеДанные КАК ВТ_ПромежуточныеДанные
+
+СГРУППИРОВАТЬ ПО
+	ВТ_ПромежуточныеДанные.НоменклатураGUID
+;
+
+////////////////////////////////////////////////////////////////////////////////
+УНИЧТОЖИТЬ ВТ_ПромежуточныеДанные
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	ВТ_СгруппированныеДанные.НоменклатураGUID КАК НоменклатураGUID,
+	ВТ_СгруппированныеДанные.НоменклатураERP КАК НоменклатураERP,
+	ВТ_СгруппированныеДанные.КоличествоОстатокERP КАК КоличествоОстатокERP,
+	ВТ_СгруппированныеДанные.НоменклатураБухСГН КАК НоменклатураБухСГН,
+	ВТ_СгруппированныеДанные.КоличествоОстатокБухСГН КАК КоличествоОстатокБухСГН,
+	ВТ_СгруппированныеДанные.КоличествоОстатокERP - ВТ_СгруппированныеДанные.КоличествоОстатокБухСГН КАК Отклонение
+{ВЫБРАТЬ
+	НоменклатураGUID,
+	НоменклатураERP.*,
+	КоличествоОстатокERP,
+	НоменклатураБухСГН.*,
+	КоличествоОстатокБухСГН,
+	Отклонение}
+ИЗ
+	ВТ_СгруппированныеДанные КАК ВТ_СгруппированныеДанные
+{ГДЕ
+	ВТ_СгруппированныеДанные.НоменклатураGUID,
+	ВТ_СгруппированныеДанные.НоменклатураERP.*,
+	ВТ_СгруппированныеДанные.КоличествоОстатокERP,
+	ВТ_СгруппированныеДанные.НоменклатураБухСГН.*,
+	ВТ_СгруппированныеДанные.КоличествоОстатокБухСГН}
+
+УПОРЯДОЧИТЬ ПО
+	НоменклатураERP,
+	НоменклатураБухСГН</query>
+		<autoFillFields>false</autoFillFields>
+		<useQueryGroupIfPossible>false</useQueryGroupIfPossible>
+	</dataSet>
+	<parameter>
+		<name>ПериодСреза</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Период среза</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:dateTime</v8:Type>
+			<v8:DateQualifiers>
+				<v8:DateFractions>DateTime</v8:DateFractions>
+			</v8:DateQualifiers>
+		</valueType>
+		<value xsi:type="xs:dateTime">0001-01-01T00:00:00</value>
+		<useRestriction>false</useRestriction>
+	</parameter>
+	<settingsVariant>
+		<dcsset:name>Сверка остатков номенклатуры ERP - Бух СГН</dcsset:name>
+		<dcsset:presentation xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Сверка остатков номенклатуры ERP - Бух СГН</v8:content>
+			</v8:item>
+		</dcsset:presentation>
+		<dcsset:settings xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows">
+			<dcsset:selection>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>СистемныеПоля.НомерПоПорядку</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>НоменклатураGUID</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>НоменклатураERP</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>НоменклатураБухСГН</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>КоличествоОстатокERP</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>КоличествоОстатокБухСГН</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>Отклонение</dcsset:field>
+				</dcsset:item>
+			</dcsset:selection>
+			<dcsset:filter>
+				<dcsset:item xsi:type="dcsset:FilterItemComparison">
+					<dcsset:left xsi:type="dcscor:Field">КоличествоОстатокERP</dcsset:left>
+					<dcsset:comparisonType>NotEqual</dcsset:comparisonType>
+					<dcsset:right xsi:type="dcscor:Field">КоличествоОстатокБухСГН</dcsset:right>
+					<dcsset:viewMode>Inaccessible</dcsset:viewMode>
+				</dcsset:item>
+			</dcsset:filter>
+			<dcsset:dataParameters>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>ПериодСреза</dcscor:parameter>
+					<dcscor:value xsi:type="v8:StandardBeginningDate">
+						<v8:variant xsi:type="v8:StandardBeginningDateVariant">BeginningOfThisDay</v8:variant>
+					</dcscor:value>
+					<dcsset:userSettingID>3c145a68-fdae-4a87-aadb-f4b3cbc4426e</dcsset:userSettingID>
+				</dcscor:item>
+			</dcsset:dataParameters>
+			<dcsset:order>
+				<dcsset:item xsi:type="dcsset:OrderItemField">
+					<dcsset:field>НоменклатураERP</dcsset:field>
+					<dcsset:orderType>Asc</dcsset:orderType>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:OrderItemField">
+					<dcsset:field>НоменклатураБухСГН</dcsset:field>
+					<dcsset:orderType>Asc</dcsset:orderType>
+				</dcsset:item>
+			</dcsset:order>
+			<dcsset:item xsi:type="dcsset:StructureItemGroup">
+				<dcsset:order>
+					<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+				</dcsset:order>
+				<dcsset:selection>
+					<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
+				</dcsset:selection>
+			</dcsset:item>
+		</dcsset:settings>
+	</settingsVariant>
+</DataCompositionSchema>

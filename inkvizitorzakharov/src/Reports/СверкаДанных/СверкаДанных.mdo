@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="32f76174-0711-444b-8e2b-7e9ada155d16">
+  <producedTypes>
+    <objectType typeId="38007f3c-933a-466b-a64c-dbb861653944" valueTypeId="099c9167-a9d3-4439-aca7-e41ec5fd01a6"/>
+    <managerType typeId="9dde17e1-b89e-4c3f-9bea-f7b8dd07ba0d" valueTypeId="a152c4ba-38fc-42c5-9962-659d87957ef6"/>
+  </producedTypes>
+  <name>СверкаДанных</name>
+  <synonym>
+    <key>ru</key>
+    <value>Сверка данных</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>CommonForm.ФормаОтчета</defaultForm>
+  <mainDataCompositionSchema>Report.СверкаДанных.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <defaultSettingsForm>CommonForm.ФормаНастроекОтчета</defaultSettingsForm>
+  <defaultVariantForm>CommonForm.ФормаВариантаОтчета</defaultVariantForm>
+  <variantsStorage>SettingsStorage.ХранилищеВариантовОтчетов</variantsStorage>
+  <forms uuid="8272caa4-2af1-413d-b4a4-0a7ee9142286">
+    <name>ФормаОтчета</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <templates uuid="8bc3ee5f-e52a-44ef-bd1c-ce5efbfa28a1">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

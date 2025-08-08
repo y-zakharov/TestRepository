@@ -1,0 +1,240 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DataCompositionSchema xmlns="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcscom="http://v8.1c.ru/8.1/data-composition-system/common" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<dataSource>
+		<name>ИсточникДанных1</name>
+		<dataSourceType>Local</dataSourceType>
+	</dataSource>
+	<dataSet xsi:type="DataSetQuery">
+		<name>НаборДанных1</name>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>КоличествоОстатокERP</dataPath>
+			<field>КоличествоОстатокERP</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Количество остаток ERP</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>СкладНемезида</dataPath>
+			<field>СкладНемезида</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Склад немезида</v8:content>
+				</v8:item>
+			</title>
+			<role>
+				<dcscom:dimension>true</dcscom:dimension>
+			</role>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>НоменклатураМандалорец</dataPath>
+			<field>НоменклатураМандалорец</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Номенклатура мандалорец</v8:content>
+				</v8:item>
+			</title>
+			<role>
+				<dcscom:dimension>true</dcscom:dimension>
+			</role>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>НоменклатураGUID</dataPath>
+			<field>НоменклатураGUID</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>НоменклатураERP</dataPath>
+			<field>НоменклатураERP</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Номенклатура ERP</v8:content>
+				</v8:item>
+			</title>
+			<role>
+				<dcscom:dimension>true</dcscom:dimension>
+			</role>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>СкладМандалорец</dataPath>
+			<field>СкладМандалорец</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Склад мандалорец</v8:content>
+				</v8:item>
+			</title>
+			<role>
+				<dcscom:dimension>true</dcscom:dimension>
+			</role>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>КоличествоОстатокМандалорец</dataPath>
+			<field>КоличествоОстатокМандалорец</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Количество остаток мандалорец</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<dataSource>ИсточникДанных1</dataSource>
+		<query>ВЫБРАТЬ
+	ОстаткиНоменклатурыНаСкладахНемезидаСрезПоследних.Номенклатура.GUID КАК НоменклатураGUID,
+	ОстаткиНоменклатурыНаСкладахНемезидаСрезПоследних.Номенклатура КАК НоменклатураERP,
+	ОстаткиНоменклатурыНаСкладахНемезидаСрезПоследних.Склад КАК СкладНемезида,
+	ЕСТЬNULL(ОстаткиНоменклатурыНаСкладахНемезидаСрезПоследних.КоличествоОстаток, 0) КАК КоличествоОстатокERP,
+	ЗНАЧЕНИЕ(Справочник.НоменклатураМандалорец.ПустаяСсылка) КАК НоменклатураМандалорец,
+	ЗНАЧЕНИЕ(Справочник.Склады.ПустаяСсылка) КАК СкладМандалорец,
+	0 КАК КоличествоОстатокМандалорец
+ПОМЕСТИТЬ ВТ_ПромежуточныеДанные
+ИЗ
+	РегистрСведений.ОстаткиНоменклатурыНаСкладахНемезида.СрезПоследних(&amp;ПериодСреза, ) КАК ОстаткиНоменклатурыНаСкладахНемезидаСрезПоследних
+
+ОБЪЕДИНИТЬ ВСЕ
+
+ВЫБРАТЬ
+	ОстаткиНоменклатурыНаСкладахМандалорецСрезПоследних.Номенклатура.GUID,
+	ЗНАЧЕНИЕ(Справочник.НоменклатураНемезида.ПустаяСсылка),
+	ЗНАЧЕНИЕ(Справочник.Склады.ПустаяСсылка),
+	0,
+	ОстаткиНоменклатурыНаСкладахМандалорецСрезПоследних.Номенклатура,
+	ОстаткиНоменклатурыНаСкладахМандалорецСрезПоследних.Склад,
+	ЕСТЬNULL(ОстаткиНоменклатурыНаСкладахМандалорецСрезПоследних.КоличествоОстаток, 0)
+ИЗ
+	РегистрСведений.ОстаткиНоменклатурыНаСкладахМандалорец.СрезПоследних(&amp;ПериодСреза, ) КАК ОстаткиНоменклатурыНаСкладахМандалорецСрезПоследних
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	ВТ_ПромежуточныеДанные.НоменклатураGUID КАК НоменклатураGUID,
+	МАКСИМУМ(ВТ_ПромежуточныеДанные.НоменклатураERP) КАК НоменклатураERP,
+	МАКСИМУМ(ВТ_ПромежуточныеДанные.НоменклатураМандалорец) КАК НоменклатураМандалорец,
+	МАКСИМУМ(ВТ_ПромежуточныеДанные.СкладНемезида) КАК СкладНемезида,
+	МАКСИМУМ(ВТ_ПромежуточныеДанные.СкладМандалорец) КАК СкладМандалорец,
+	СУММА(ВТ_ПромежуточныеДанные.КоличествоОстатокERP) КАК КоличествоОстатокERP,
+	СУММА(ВТ_ПромежуточныеДанные.КоличествоОстатокМандалорец) КАК КоличествоОстатокМандалорец
+ПОМЕСТИТЬ ВТ_СгруппированныеДанные
+ИЗ
+	ВТ_ПромежуточныеДанные КАК ВТ_ПромежуточныеДанные
+
+СГРУППИРОВАТЬ ПО
+	ВТ_ПромежуточныеДанные.НоменклатураGUID
+;
+
+////////////////////////////////////////////////////////////////////////////////
+УНИЧТОЖИТЬ ВТ_ПромежуточныеДанные
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	ВТ_СгруппированныеДанные.НоменклатураGUID КАК НоменклатураGUID,
+	ВТ_СгруппированныеДанные.НоменклатураERP КАК НоменклатураERP,
+	ВТ_СгруппированныеДанные.НоменклатураМандалорец КАК НоменклатураМандалорец,
+	ВТ_СгруппированныеДанные.СкладНемезида КАК СкладНемезида,
+	ВТ_СгруппированныеДанные.СкладМандалорец КАК СкладМандалорец,
+	ВТ_СгруппированныеДанные.КоличествоОстатокERP КАК КоличествоОстатокERP,
+	ВТ_СгруппированныеДанные.КоличествоОстатокМандалорец КАК КоличествоОстатокМандалорец
+{ВЫБРАТЬ
+	НоменклатураGUID,
+	НоменклатураERP.*,
+	НоменклатураМандалорец.*,
+	СкладНемезида.*,
+	СкладМандалорец.*,
+	КоличествоОстатокERP,
+	КоличествоОстатокМандалорец}
+ИЗ
+	ВТ_СгруппированныеДанные КАК ВТ_СгруппированныеДанные
+{ГДЕ
+	ВТ_СгруппированныеДанные.НоменклатураGUID,
+	ВТ_СгруппированныеДанные.НоменклатураERP.*,
+	ВТ_СгруппированныеДанные.НоменклатураМандалорец.*,
+	ВТ_СгруппированныеДанные.СкладНемезида.*,
+	ВТ_СгруппированныеДанные.СкладМандалорец.*,
+	ВТ_СгруппированныеДанные.КоличествоОстатокERP,
+	ВТ_СгруппированныеДанные.КоличествоОстатокМандалорец}</query>
+		<autoFillFields>false</autoFillFields>
+	</dataSet>
+	<parameter>
+		<name>ПериодСреза</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Период среза</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:dateTime</v8:Type>
+			<v8:DateQualifiers>
+				<v8:DateFractions>DateTime</v8:DateFractions>
+			</v8:DateQualifiers>
+		</valueType>
+		<value xsi:type="xs:dateTime">0001-01-01T00:00:00</value>
+		<useRestriction>false</useRestriction>
+	</parameter>
+	<settingsVariant>
+		<dcsset:name>Основной</dcsset:name>
+		<dcsset:presentation xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Сверка остатков номенклатуры ERP - Мандалорец</v8:content>
+			</v8:item>
+		</dcsset:presentation>
+		<dcsset:settings xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows">
+			<dcsset:selection>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>СистемныеПоля.НомерПоПорядкуВГруппировке</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>НоменклатураGUID</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>НоменклатураERP</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>НоменклатураМандалорец</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>СкладНемезида</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>СкладМандалорец</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>КоличествоОстатокERP</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>КоличествоОстатокМандалорец</dcsset:field>
+				</dcsset:item>
+			</dcsset:selection>
+			<dcsset:filter>
+				<dcsset:item xsi:type="dcsset:FilterItemComparison">
+					<dcsset:left xsi:type="dcscor:Field">КоличествоОстатокERP</dcsset:left>
+					<dcsset:comparisonType>NotEqual</dcsset:comparisonType>
+					<dcsset:right xsi:type="dcscor:Field">КоличествоОстатокМандалорец</dcsset:right>
+				</dcsset:item>
+			</dcsset:filter>
+			<dcsset:dataParameters>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>ПериодСреза</dcscor:parameter>
+					<dcscor:value xsi:type="v8:StandardBeginningDate">
+						<v8:variant xsi:type="v8:StandardBeginningDateVariant">BeginningOfThisDay</v8:variant>
+					</dcscor:value>
+					<dcsset:userSettingID>47465e85-9a51-4c81-941d-282ebedcb179</dcsset:userSettingID>
+				</dcscor:item>
+			</dcsset:dataParameters>
+			<dcsset:item xsi:type="dcsset:StructureItemGroup">
+				<dcsset:order>
+					<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+				</dcsset:order>
+				<dcsset:selection>
+					<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
+				</dcsset:selection>
+			</dcsset:item>
+		</dcsset:settings>
+	</settingsVariant>
+</DataCompositionSchema>

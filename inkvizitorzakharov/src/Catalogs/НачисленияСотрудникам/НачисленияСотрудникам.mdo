@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ca45973a-f0ca-49b4-81f3-fe5e7343e069">
+  <producedTypes>
+    <objectType typeId="07da78bb-3653-48fa-80d1-f0835f2b3e30" valueTypeId="3ef301df-07bf-4f49-a7d4-11d7a3ab069f"/>
+    <refType typeId="755bb274-15a9-4c43-8542-c040d9dc2d95" valueTypeId="1179d2af-9e49-4a92-9fa1-0054cb18fbe8"/>
+    <selectionType typeId="7b407828-283e-437c-96ed-8c9195cad337" valueTypeId="1d765f00-48f2-4f72-b8f5-280225f279ff"/>
+    <listType typeId="7f70703f-6751-4757-980b-536f54bf219b" valueTypeId="d58b707c-5a43-4c65-885f-5cb4ecee806c"/>
+    <managerType typeId="acc7f343-88a6-456a-b5f8-131609e6a975" valueTypeId="5f9d6006-c4b6-46f4-9d11-949239d59d6a"/>
+  </producedTypes>
+  <name>НачисленияСотрудникам</name>
+  <synonym>
+    <key>ru</key>
+    <value>Начисления сотрудникам</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.НачисленияСотрудникам.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.НачисленияСотрудникам.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>5</codeLength>
+  <descriptionLength>100</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:Catalog>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="36bb69c0-9547-4abf-abf1-6d9c097983c1">
+  <name>Мандалорец</name>
+  <synonym>
+    <key>ru</key>
+    <value>Мандалорец</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>Document.РеализацииМандалорец</content>
+  <content>Document.КорректировкиРеализацийМандалорец</content>
+  <content>Document.ТрансферЦенМандалорец</content>
+  <content>Document.ПеремещенияМандалорец</content>
+  <content>Document.ОтчетПроизводстваЗаСменуМандалорец</content>
+  <content>Document.ПлатежноеПоручениеИсходящееМандалорец</content>
+  <content>Document.ПлатежноеПоручениеВходящееМандалорец</content>
+  <content>Document.ПоступленияМандалорец</content>
+  <content>Document.ТребованиеНакладнаяМандалорец</content>
+  <content>Document.ОприходованиеТоваровМандалорец</content>
+  <content>Document.СписаниеТоваровМандалорец</content>
+  <content>Document.КомплектацияНоменклатурыМандалорец</content>
+  <content>Catalog.НоменклатураБухСГН</content>
+  <content>Catalog.НоменклатураМандалорец</content>
+  <content>Report.СверкаНоменклатуры</content>
+  <content>Document.ОстаткиНоменклатурыНаСкладахМандалорец</content>
+  <parentSubsystem>Subsystem.СверкаДокументов</parentSubsystem>
+</mdclass:Subsystem>

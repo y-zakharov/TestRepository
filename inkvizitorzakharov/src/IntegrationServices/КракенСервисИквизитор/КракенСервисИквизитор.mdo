@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:IntegrationService xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="e0af3022-3f1e-471c-b38d-64051991e0bf">
+  <producedTypes>
+    <managerType typeId="af14c924-0664-47e6-8e1d-b67c87e1299d" valueTypeId="df9c8271-1764-485b-b6b7-ac30725bbccb"/>
+  </producedTypes>
+  <name>КракенСервисИквизитор</name>
+  <synonym>
+    <key>ru</key>
+    <value>Кракен сервис иквизитор</value>
+  </synonym>
+  <comment>//гпа 2025-08-07 70797</comment>
+  <externalIntegrationServiceAddress>http://192.168.70.61:9090/applications/NemezidaInkvizitorTest-dev</externalIntegrationServiceAddress>
+  <integrationServiceChannels uuid="d1c21dc2-5eaf-4ccd-8687-b973d585db88">
+    <producedTypes>
+      <managerType typeId="482e809e-f402-4c22-94d0-f8f5171c1709" valueTypeId="5244349a-ae3e-42b3-9970-58ec217903cb"/>
+    </producedTypes>
+    <name>p_gorbach_Немезида_Инквизитор_Тест_Основной_Немезида_Инквизитор_ИнквизиторПриемник</name>
+    <externalIntegrationServiceChannelName>p_gorbach::Немезида_Инквизитор_Тест::Основной::Немезида_Инквизитор.ИнквизиторПриемник</externalIntegrationServiceChannelName>
+    <messageDirection>Receive</messageDirection>
+    <receiveMessageProcessing>p_gorbach_Немезида_Инквизитор_Тест_Основной_Немезида_Инквизитор_ИнквизиторПриемникОбработкаПолученияСообщения</receiveMessageProcessing>
+    <transactioned>true</transactioned>
+  </integrationServiceChannels>
+  <integrationServiceChannels uuid="16f4a018-36f5-4fbe-9713-29a8f01278be">
+    <producedTypes>
+      <managerType typeId="7608d94d-d187-47fa-b76f-8518ad92e349" valueTypeId="69b27f48-62ef-4c2b-bade-715743f16baa"/>
+    </producedTypes>
+    <name>p_gorbach_Немезида_Инквизитор_Тест_Основной_Немезида_Инквизитор_ИнквизиторИсточник</name>
+    <externalIntegrationServiceChannelName>p_gorbach::Немезида_Инквизитор_Тест::Основной::Немезида_Инквизитор.ИнквизиторИсточник</externalIntegrationServiceChannelName>
+    <transactioned>true</transactioned>
+  </integrationServiceChannels>
+</mdclass:IntegrationService>

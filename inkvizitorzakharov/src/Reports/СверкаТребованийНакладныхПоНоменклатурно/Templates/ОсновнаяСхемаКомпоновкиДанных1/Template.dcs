@@ -1,0 +1,533 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DataCompositionSchema xmlns="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcscom="http://v8.1c.ru/8.1/data-composition-system/common" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<dataSource>
+		<name>ИсточникДанных1</name>
+		<dataSourceType>Local</dataSourceType>
+	</dataSource>
+	<dataSet xsi:type="DataSetQuery">
+		<name>НаборДанных1</name>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>СкладНемезида</dataPath>
+			<field>СкладНемезида</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Склад нем</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>СсылкаНемезида</dataPath>
+			<field>СсылкаНемезида</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Ссылка нем</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ДатаНемезида</dataPath>
+			<field>ДатаНемезида</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Дата нем</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>НомерНемезида</dataPath>
+			<field>НомерНемезида</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Номер нем</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ПроведенНемезида</dataPath>
+			<field>ПроведенНемезида</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Проведен нем</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ПометкаУдаленияНемезида</dataPath>
+			<field>ПометкаУдаленияНемезида</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Пометка удаления нем</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>GUID</dataPath>
+			<field>GUID</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Правило</dataPath>
+			<field>Правило</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Правило</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ОсновноеСредство</dataPath>
+			<field>ОсновноеСредство</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>КоличествоНемезида</dataPath>
+			<field>КоличествоНемезида</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Количество нем</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>НоменклатураНемезида</dataPath>
+			<field>НоменклатураНемезида</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Номенклатура нем</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>НомерМандалорец</dataPath>
+			<field>НомерМандалорец</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Номер мандалорец</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>КоличествоМандалорец</dataPath>
+			<field>КоличествоМандалорец</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Количество мандалорец</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ПроведенМандалорец</dataPath>
+			<field>ПроведенМандалорец</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Проведен мандалорец</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ДатаМандалорец</dataPath>
+			<field>ДатаМандалорец</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Дата мандалорец</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ПометкаУдаленияМандалорец</dataPath>
+			<field>ПометкаУдаленияМандалорец</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Пометка удаления мандалорец</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>СкладМандалорец</dataPath>
+			<field>СкладМандалорец</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Склад мандалорец</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>СсылкаМандалорец</dataPath>
+			<field>СсылкаМандалорец</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Ссылка мандалорец</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>НоменклатураМандалорец</dataPath>
+			<field>НоменклатураМандалорец</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Номенклатура мандалорец</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ЕстьРасхождения</dataPath>
+			<field>ЕстьРасхождения</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Есть расхождения</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<dataSource>ИсточникДанных1</dataSource>
+		<query>ВЫБРАТЬ
+	ДокМандалорец.Ссылка.GUID КАК GUID,
+	ДокМандалорец.Ссылка.Номер КАК НомерМандалорец,
+	ДокМандалорец.Ссылка.ТребованиеНакладнаяПроведен КАК ПроведенМандалорец,
+	ДокМандалорец.Ссылка.ТребованиеНакладнаяПометкаУдаления КАК ПометкаУдаленияМандалорец,
+	ДокМандалорец.Ссылка.ТребованиеНакладнаяДата КАК ДатаМандалорец,
+	ДокМандалорец.Ссылка.Склад КАК СкладМандалорец,
+	ДокМандалорец.Ссылка КАК СсылкаМандалорец,
+	"ТребованиеНакладная_ДвижениеПродукцииИМатериалов" КАК Правило,
+	ДокМандалорец.ОсновноеСредство КАК ОсновноеСредство,
+	ДокМандалорец.Номенклатура КАК НоменклатураМандалорец,
+	СУММА(ДокМандалорец.Количество) КАК КоличествоМандалорец
+ПОМЕСТИТЬ ВТ_Мандалорец
+ИЗ
+	Документ.ТребованиеНакладнаяМандалорец.Материалы КАК ДокМандалорец
+ГДЕ
+	ДокМандалорец.Ссылка.ХарактерЗатрат = &amp;ХарактерЗатрат
+	И ДокМандалорец.Ссылка.ТребованиеНакладнаяДата МЕЖДУ &amp;ДатаНачала И &amp;ДатаОкончания
+	И ДокМандалорец.Ссылка.ПометкаУдаления = ЛОЖЬ
+
+СГРУППИРОВАТЬ ПО
+	ДокМандалорец.Номенклатура,
+	ДокМандалорец.Ссылка,
+	ДокМандалорец.ОсновноеСредство,
+	ДокМандалорец.Ссылка.GUID,
+	ДокМандалорец.Ссылка.Номер,
+	ДокМандалорец.Ссылка.ТребованиеНакладнаяПроведен,
+	ДокМандалорец.Ссылка.ТребованиеНакладнаяПометкаУдаления,
+	ДокМандалорец.Ссылка.ТребованиеНакладнаяДата,
+	ДокМандалорец.Ссылка.Склад
+
+ОБЪЕДИНИТЬ ВСЕ
+
+ВЫБРАТЬ
+	ДокМандалорец.Ссылка.GUID,
+	ДокМандалорец.Ссылка.Номер,
+	ДокМандалорец.Ссылка.ТребованиеНакладнаяПроведен,
+	ДокМандалорец.Ссылка.ТребованиеНакладнаяПометкаУдаления,
+	ДокМандалорец.Ссылка.ТребованиеНакладнаяДата,
+	ДокМандалорец.Ссылка.Склад,
+	ДокМандалорец.Ссылка,
+	"ТребованиеНакладная_ВнутреннееПотребление",
+	ДокМандалорец.ОсновноеСредство,
+	ДокМандалорец.Номенклатура,
+	СУММА(ДокМандалорец.Количество)
+ИЗ
+	Документ.ТребованиеНакладнаяМандалорец.Материалы КАК ДокМандалорец
+ГДЕ
+	ДокМандалорец.Ссылка.ХарактерЗатрат &lt;&gt; &amp;ХарактерЗатрат
+	И ДокМандалорец.Ссылка.ТребованиеНакладнаяДата МЕЖДУ &amp;ДатаНачала И &amp;ДатаОкончания
+	И ДокМандалорец.Ссылка.ПометкаУдаления = ЛОЖЬ
+
+СГРУППИРОВАТЬ ПО
+	ДокМандалорец.ОсновноеСредство,
+	ДокМандалорец.Номенклатура,
+	ДокМандалорец.Ссылка,
+	ДокМандалорец.Ссылка.GUID,
+	ДокМандалорец.Ссылка.Номер,
+	ДокМандалорец.Ссылка.ТребованиеНакладнаяПроведен,
+	ДокМандалорец.Ссылка.ТребованиеНакладнаяПометкаУдаления,
+	ДокМандалорец.Ссылка.ТребованиеНакладнаяДата,
+	ДокМандалорец.Ссылка.Склад
+
+ИНДЕКСИРОВАТЬ ПО
+	GUID
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	ДокНемезида.Ссылка.GUID КАК GUID,
+	ДокНемезида.Ссылка.Номер КАК НомерНемезида,
+	ДокНемезида.Ссылка.ДвижениеПродукцииИМатериаловПроведен КАК ПроведенНемезида,
+	ДокНемезида.Ссылка.ДвижениеПродукцииИМатериаловПометкаУдаления КАК ПометкаУдаленияНемезида,
+	ДокНемезида.Ссылка.ДвижениеПродукцииИМатериаловДата КАК ДатаНемезида,
+	ДокНемезида.Ссылка.СкладОтправитель КАК СкладНемезида,
+	ДокНемезида.Ссылка КАК СсылкаНемезида,
+	ДокНемезида.Номенклатура КАК НоменклатураНемезида,
+	СУММА(ДокНемезида.Количество) КАК КоличествоНемезида
+ПОМЕСТИТЬ ВТ_Немезида
+ИЗ
+	Документ.ДвижениеПродукцииИМатериаловНемезида.Товары КАК ДокНемезида
+ГДЕ
+	ДокНемезида.Ссылка.ДвижениеПродукцииИМатериаловДата МЕЖДУ &amp;ДатаНачала И &amp;ДатаОкончания
+
+СГРУППИРОВАТЬ ПО
+	ДокНемезида.Ссылка,
+	ДокНемезида.Номенклатура,
+	ДокНемезида.Ссылка.GUID,
+	ДокНемезида.Ссылка.Номер,
+	ДокНемезида.Ссылка.ДвижениеПродукцииИМатериаловПроведен,
+	ДокНемезида.Ссылка.ДвижениеПродукцииИМатериаловПометкаУдаления,
+	ДокНемезида.Ссылка.ДвижениеПродукцииИМатериаловДата,
+	ДокНемезида.Ссылка.СкладОтправитель
+
+ОБЪЕДИНИТЬ ВСЕ
+
+ВЫБРАТЬ
+	ВнутреннееПотреблениеНемезидаТовары.Ссылка.GUID,
+	ВнутреннееПотреблениеНемезидаТовары.Ссылка.Номер,
+	ВнутреннееПотреблениеНемезидаТовары.Ссылка.ВнутреннееПотреблениеПроведен,
+	ВнутреннееПотреблениеНемезидаТовары.Ссылка.ВнутреннееПотреблениеПометкаУдаления,
+	ВнутреннееПотреблениеНемезидаТовары.Ссылка.ВнутреннееПотреблениеДата,
+	ВнутреннееПотреблениеНемезидаТовары.Ссылка.Склад,
+	ВнутреннееПотреблениеНемезидаТовары.Ссылка,
+	ВнутреннееПотреблениеНемезидаТовары.Номенклатура,
+	СУММА(ВнутреннееПотреблениеНемезидаТовары.Количество)
+ИЗ
+	Документ.ВнутреннееПотреблениеНемезида.Товары КАК ВнутреннееПотреблениеНемезидаТовары
+ГДЕ
+	ВнутреннееПотреблениеНемезидаТовары.Ссылка.ВнутреннееПотреблениеДата МЕЖДУ &amp;ДатаНачала И &amp;ДатаОкончания
+
+СГРУППИРОВАТЬ ПО
+	ВнутреннееПотреблениеНемезидаТовары.Ссылка,
+	ВнутреннееПотреблениеНемезидаТовары.Ссылка.GUID,
+	ВнутреннееПотреблениеНемезидаТовары.Ссылка.Номер,
+	ВнутреннееПотреблениеНемезидаТовары.Ссылка.ВнутреннееПотреблениеПроведен,
+	ВнутреннееПотреблениеНемезидаТовары.Ссылка.ВнутреннееПотреблениеПометкаУдаления,
+	ВнутреннееПотреблениеНемезидаТовары.Ссылка.ВнутреннееПотреблениеДата,
+	ВнутреннееПотреблениеНемезидаТовары.Ссылка.Склад,
+	ВнутреннееПотреблениеНемезидаТовары.Номенклатура
+
+ИНДЕКСИРОВАТЬ ПО
+	GUID
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	ВТ_Мандалорец.НомерМандалорец КАК НомерМандалорец,
+	ВТ_Немезида.НомерНемезида КАК НомерНемезида,
+	ВТ_Мандалорец.ДатаМандалорец КАК ДатаМандалорец,
+	ВТ_Немезида.ДатаНемезида КАК ДатаНемезида,
+	ВТ_Мандалорец.ПроведенМандалорец КАК ПроведенМандалорец,
+	ЕСТЬNULL(ВТ_Немезида.ПроведенНемезида, ЛОЖЬ) КАК ПроведенНемезида,
+	ВТ_Мандалорец.ПометкаУдаленияМандалорец КАК ПометкаУдаленияМандалорец,
+	ЕСТЬNULL(ВТ_Немезида.ПометкаУдаленияНемезида, ЛОЖЬ) КАК ПометкаУдаленияНемезида,
+	ВТ_Мандалорец.СкладМандалорец КАК СкладМандалорец,
+	ВТ_Немезида.СкладНемезида КАК СкладНемезида,
+	ВТ_Мандалорец.СсылкаМандалорец КАК СсылкаМандалорец,
+	ВТ_Немезида.СсылкаНемезида КАК СсылкаНемезида,
+	ВТ_Мандалорец.GUID КАК GUID,
+	ВТ_Мандалорец.Правило КАК Правило,
+	ВТ_Мандалорец.ОсновноеСредство КАК ОсновноеСредство,
+	ЕСТЬNULL(ВТ_Мандалорец.НоменклатураМандалорец, ЗНАЧЕНИЕ(Справочник.Номенклатура.ПустаяСсылка)) КАК НоменклатураМандалорец,
+	ЕСТЬNULL(ВТ_Мандалорец.КоличествоМандалорец, 0) КАК КоличествоМандалорец,
+	ЕСТЬNULL(ВТ_Немезида.НоменклатураНемезида, ЗНАЧЕНИЕ(Справочник.Номенклатура.ПустаяСсылка)) КАК НоменклатураНемезида,
+	ЕСТЬNULL(ВТ_Немезида.КоличествоНемезида, 0) КАК КоличествоНемезида,
+	ВЫБОР
+		КОГДА ЕСТЬNULL(ВТ_Мандалорец.НоменклатураМандалорец, ЗНАЧЕНИЕ(Справочник.Номенклатура.ПустаяСсылка)) &lt;&gt; ЕСТЬNULL(ВТ_Немезида.НоменклатураНемезида, ЗНАЧЕНИЕ(Справочник.Номенклатура.ПустаяСсылка))
+				ИЛИ ЕСТЬNULL(ВТ_Мандалорец.КоличествоМандалорец, 0) &lt;&gt; ЕСТЬNULL(ВТ_Немезида.КоличествоНемезида, 0)
+			ТОГДА ИСТИНА
+		ИНАЧЕ ЛОЖЬ
+	КОНЕЦ КАК ЕстьРасхождения
+ИЗ
+	ВТ_Мандалорец КАК ВТ_Мандалорец
+		ПОЛНОЕ СОЕДИНЕНИЕ ВТ_Немезида КАК ВТ_Немезида
+		ПО ВТ_Мандалорец.GUID = ВТ_Немезида.GUID
+			И (ЕСТЬNULL(ВТ_Мандалорец.НоменклатураМандалорец, ЗНАЧЕНИЕ(Справочник.Номенклатура.ПустаяСсылка)) = ЕСТЬNULL(ВТ_Немезида.НоменклатураНемезида, ЗНАЧЕНИЕ(Справочник.Номенклатура.ПустаяСсылка)))</query>
+	</dataSet>
+	<parameter>
+		<name>ДатаНачала</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Дата начала</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:dateTime</v8:Type>
+			<v8:DateQualifiers>
+				<v8:DateFractions>DateTime</v8:DateFractions>
+			</v8:DateQualifiers>
+		</valueType>
+		<value xsi:type="xs:dateTime">0001-01-01T00:00:00</value>
+		<useRestriction>false</useRestriction>
+	</parameter>
+	<parameter>
+		<name>ДатаОкончания</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Дата окончания</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:dateTime</v8:Type>
+			<v8:DateQualifiers>
+				<v8:DateFractions>DateTime</v8:DateFractions>
+			</v8:DateQualifiers>
+		</valueType>
+		<value xsi:type="xs:dateTime">0001-01-01T00:00:00</value>
+		<useRestriction>false</useRestriction>
+		<expression>КонецПериода(&amp;ДатаОкончания,"День")</expression>
+	</parameter>
+	<parameter>
+		<name>ХарактерЗатрат</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Характер затрат</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:string</v8:Type>
+			<v8:StringQualifiers>
+				<v8:Length>0</v8:Length>
+				<v8:AllowedLength>Variable</v8:AllowedLength>
+			</v8:StringQualifiers>
+		</valueType>
+		<value xsi:type="xs:string">Производственные расходы</value>
+		<useRestriction>true</useRestriction>
+	</parameter>
+	<settingsVariant>
+		<dcsset:name>СверкаТребованийНакладных</dcsset:name>
+		<dcsset:presentation xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Сверка требований</v8:content>
+			</v8:item>
+		</dcsset:presentation>
+		<dcsset:settings xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows">
+			<dcsset:selection>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ДатаМандалорец</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ДатаНемезида</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>НомерМандалорец</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>НомерНемезида</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:use>false</dcsset:use>
+					<dcsset:field>СкладМандалорец</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:use>false</dcsset:use>
+					<dcsset:field>СкладНемезида</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>НоменклатураМандалорец</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>НоменклатураНемезида</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>КоличествоМандалорец</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>КоличествоНемезида</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ЕстьРасхождения</dcsset:field>
+				</dcsset:item>
+			</dcsset:selection>
+			<dcsset:filter>
+				<dcsset:item xsi:type="dcsset:FilterItemGroup">
+					<dcsset:groupType>OrGroup</dcsset:groupType>
+					<dcsset:item xsi:type="dcsset:FilterItemComparison">
+						<dcsset:use>false</dcsset:use>
+						<dcsset:left xsi:type="dcscor:Field">ПометкаУдаленияМандалорец</dcsset:left>
+						<dcsset:comparisonType>NotEqual</dcsset:comparisonType>
+						<dcsset:right xsi:type="dcscor:Field">ПометкаУдаленияНемезида</dcsset:right>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:FilterItemComparison">
+						<dcsset:use>false</dcsset:use>
+						<dcsset:left xsi:type="dcscor:Field">ПроведенМандалорец</dcsset:left>
+						<dcsset:comparisonType>NotEqual</dcsset:comparisonType>
+						<dcsset:right xsi:type="dcscor:Field">ПроведенНемезида</dcsset:right>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:FilterItemComparison">
+						<dcsset:left xsi:type="dcscor:Field">ЕстьРасхождения</dcsset:left>
+						<dcsset:comparisonType>Equal</dcsset:comparisonType>
+						<dcsset:right xsi:type="xs:boolean">true</dcsset:right>
+					</dcsset:item>
+				</dcsset:item>
+			</dcsset:filter>
+			<dcsset:dataParameters>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>ДатаНачала</dcscor:parameter>
+					<dcscor:value xsi:type="v8:StandardBeginningDate">
+						<v8:variant xsi:type="v8:StandardBeginningDateVariant">BeginningOfLastMonth</v8:variant>
+					</dcscor:value>
+					<dcsset:userSettingID>4bb8eddd-dd3e-4c59-86fc-bc15d34969a6</dcsset:userSettingID>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>ДатаОкончания</dcscor:parameter>
+					<dcscor:value xsi:type="v8:StandardBeginningDate">
+						<v8:variant xsi:type="v8:StandardBeginningDateVariant">BeginningOfThisMonth</v8:variant>
+					</dcscor:value>
+					<dcsset:userSettingID>9d8722e1-6904-40a9-9efc-78e10f54ff03</dcsset:userSettingID>
+				</dcscor:item>
+			</dcsset:dataParameters>
+			<dcsset:order>
+				<dcsset:item xsi:type="dcsset:OrderItemField">
+					<dcsset:field>ДатаМандалорец</dcsset:field>
+					<dcsset:orderType>Asc</dcsset:orderType>
+				</dcsset:item>
+			</dcsset:order>
+			<dcsset:item xsi:type="dcsset:StructureItemGroup">
+				<dcsset:groupItems>
+					<dcsset:item xsi:type="dcsset:GroupItemField">
+						<dcsset:field>ДатаМандалорец</dcsset:field>
+						<dcsset:groupType>Items</dcsset:groupType>
+						<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+						<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+						<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:GroupItemField">
+						<dcsset:field>НомерМандалорец</dcsset:field>
+						<dcsset:groupType>Items</dcsset:groupType>
+						<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+						<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+						<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+					</dcsset:item>
+				</dcsset:groupItems>
+				<dcsset:order>
+					<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+				</dcsset:order>
+				<dcsset:selection>
+					<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
+				</dcsset:selection>
+				<dcsset:item xsi:type="dcsset:StructureItemGroup">
+					<dcsset:order>
+						<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+					</dcsset:order>
+					<dcsset:selection>
+						<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
+					</dcsset:selection>
+				</dcsset:item>
+			</dcsset:item>
+		</dcsset:settings>
+	</settingsVariant>
+</DataCompositionSchema>

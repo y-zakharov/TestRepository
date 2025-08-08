@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="3a25a10d-5f7d-4f6d-8175-89c4644a15d6">
+  <name>КракенЯдроСервер</name>
+  <synonym>
+    <key>ru</key>
+    <value>КракенЯдроСервер ( Сиб гурман )</value>
+  </synonym>
+  <server>true</server>
+  <serverCall>true</serverCall>
+  <privileged>true</privileged>
+</mdclass:CommonModule>

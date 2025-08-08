@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a5cace42-2edc-43ee-8807-262b03ffc2e2">
+  <producedTypes>
+    <objectType typeId="5f419521-f03f-4bf0-b1c3-60c5b06b2fe3" valueTypeId="3866e135-6c80-4c38-8085-58534ad2b7c2"/>
+    <managerType typeId="3fee2214-a544-4700-ab1a-90236eb7b7d7" valueTypeId="b9070ec1-1576-4b21-94b7-017e16681e6a"/>
+  </producedTypes>
+  <name>СверкаПоступлений</name>
+  <synonym>
+    <key>ru</key>
+    <value>Сверка поступлений</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>CommonForm.ФормаОтчета</defaultForm>
+  <mainDataCompositionSchema>Report.СверкаПоступлений.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <defaultSettingsForm>CommonForm.ФормаНастроекОтчета</defaultSettingsForm>
+  <defaultVariantForm>CommonForm.ФормаВариантаОтчета</defaultVariantForm>
+  <variantsStorage>SettingsStorage.ХранилищеВариантовОтчетов</variantsStorage>
+  <templates uuid="70ab4206-8ff4-4d7c-b763-bf1137e61c19">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

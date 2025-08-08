@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:ScheduledJob xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="7325b58d-cddf-43cd-b1b7-2c424a36f3ab">
+  <name>ЗапросНесопоставленныхДокументов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Запрос несопоставленных документов</value>
+  </synonym>
+  <methodName>CommonModule.КП_РегламентныеЗадания.ЗапросНесопоставленныхДокументов</methodName>
+  <description>Запрос несопоставленных документов</description>
+  <key>Запрос несопоставленных документов</key>
+  <use>true</use>
+  <predefined>true</predefined>
+  <restartCountOnFailure>3</restartCountOnFailure>
+  <restartIntervalOnFailure>10</restartIntervalOnFailure>
+</mdclass:ScheduledJob>

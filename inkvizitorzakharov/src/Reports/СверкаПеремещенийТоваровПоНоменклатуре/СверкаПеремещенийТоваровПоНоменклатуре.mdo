@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="4aa2df84-00e1-47ac-95ca-bb4ba100d407">
+  <producedTypes>
+    <objectType typeId="3ff3d3f9-1924-4fa3-b035-c8c126872d10" valueTypeId="9d3a1306-4edb-410c-807a-eb5ca6a40a4e"/>
+    <managerType typeId="27146107-b9fb-49e5-952f-295a3160e80d" valueTypeId="bbfc8b7c-2a38-43ee-b9ca-10aa7a6d2570"/>
+  </producedTypes>
+  <name>СверкаПеремещенийТоваровПоНоменклатуре</name>
+  <synonym>
+    <key>ru</key>
+    <value>Сверка перемещений товаров по номенклатуре</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>Report.СверкаПеремещенийТоваровПоНоменклатуре.Form.ФормаОтчета</defaultForm>
+  <mainDataCompositionSchema>Report.СверкаПеремещенийТоваровПоНоменклатуре.Template.ОсновнаяСхемаКомпоновкиДанных1</mainDataCompositionSchema>
+  <defaultSettingsForm>Report.СверкаПеремещенийТоваровПоНоменклатуре.Form.ФормаНастроек</defaultSettingsForm>
+  <variantsStorage>SettingsStorage.ХранилищеВариантовОтчетов</variantsStorage>
+  <forms uuid="86d18ced-b5d2-42e0-a0fa-913e925aeb62">
+    <name>ФормаОтчета</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="2f66911d-d8ee-4731-90c2-bbf94808e0a0">
+    <name>ФормаНастроек</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма настроек</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <templates uuid="6586069c-49ec-4258-a802-b6fc85654880">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+  <templates uuid="29e4490e-0f19-4eec-bf1a-886cc3ac744f">
+    <name>ОсновнаяСхемаКомпоновкиДанных1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных1</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

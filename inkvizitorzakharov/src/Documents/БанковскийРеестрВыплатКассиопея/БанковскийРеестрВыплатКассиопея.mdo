@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a7606f53-2651-4239-a6f4-521be93b0607">
+  <producedTypes>
+    <objectType typeId="e1d4ccb5-7ecc-437a-b16f-e48a00db619e" valueTypeId="4427a648-1612-4490-bc0d-2c51887cd8ec"/>
+    <refType typeId="6e8d5ba0-6f7d-478e-822f-5c71f3a96427" valueTypeId="ffacfa30-b0ac-4776-9169-b98843e3ac4a"/>
+    <selectionType typeId="b3436a0c-d97a-49c8-a208-1c5879b423ff" valueTypeId="2f14028d-8456-4925-9c38-7e8cd1e0e515"/>
+    <listType typeId="d674f61c-b183-44de-830c-256d6725a05c" valueTypeId="1e10ab7b-50b8-4bc5-80ba-ce617c5bd6c1"/>
+    <managerType typeId="e61c4493-3b67-4245-aea9-acd18d008bf0" valueTypeId="c91f20e2-6281-497a-84a3-5039e34794af"/>
+  </producedTypes>
+  <name>БанковскийРеестрВыплатКассиопея</name>
+  <synonym>
+    <key>ru</key>
+    <value>Банковский реестр выплат Кассиопея</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Document.БанковскийРеестрВыплатКассиопея.StandardAttribute.Number</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <numberType>String</numberType>
+  <numberLength>9</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultObjectForm>Document.БанковскийРеестрВыплатКассиопея.Form.ФормаДокумента</defaultObjectForm>
+  <defaultListForm>Document.БанковскийРеестрВыплатКассиопея.Form.ФормаСписка</defaultListForm>
+  <postInPrivilegedMode>true</postInPrivilegedMode>
+  <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
+  <attributes uuid="186ca652-ed71-43f6-9d58-4965f98376f0">
+    <name>ПериодРегистрации</name>
+    <synonym>
+      <key>ru</key>
+      <value>Период регистрации</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers>
+        <dateFractions>Date</dateFractions>
+      </dateQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="404b7429-9fe9-432c-a43a-a2593f0e2627">
+    <name>Организация</name>
+    <synonym>
+      <key>ru</key>
+      <value>Организация</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Организации</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <forms uuid="f3c4d35a-a32a-479b-ab93-24c54046d772">
+    <name>ФормаДокумента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма документа</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="9e8cae0b-b668-4f88-a572-b6c35c0cc58e">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <tabularSections uuid="5e395810-c319-4387-af2e-66481d51f273">
+    <producedTypes>
+      <objectType typeId="4d638c6e-ac0e-4eb3-9395-60ec58d6012e" valueTypeId="0c91033b-3a59-46ec-a37d-5210003450cd"/>
+      <rowType typeId="0ce6feb3-8ad3-4066-b701-3bae42bca765" valueTypeId="1219ec97-13ce-4706-97b1-cb4602b7f637"/>
+    </producedTypes>
+    <name>ЗачислениеЗарплаты</name>
+    <synonym>
+      <key>ru</key>
+      <value>Зачисление зарплаты</value>
+    </synonym>
+    <attributes uuid="f6211605-b59d-4545-8ebc-44c8d2707fcf">
+      <name>ФизическоеЛицо</name>
+      <synonym>
+        <key>ru</key>
+        <value>Физическое лицо</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.ФизическиеЛица</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="a7d09812-78ec-41a0-99f4-15c532834d2a">
+      <name>НомерЛицевогоСчета</name>
+      <synonym>
+        <key>ru</key>
+        <value>Номер лицевого счета</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>20</length>
+        </stringQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="12e8a13a-b094-4bfa-a584-0d33cfdb6e4f">
+      <name>Сумма</name>
+      <synonym>
+        <key>ru</key>
+        <value>Сумма</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>14</precision>
+          <scale>2</scale>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+  </tabularSections>
+</mdclass:Document>

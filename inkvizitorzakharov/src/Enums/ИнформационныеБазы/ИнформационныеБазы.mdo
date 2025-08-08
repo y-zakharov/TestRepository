@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="1c1dd57b-abdd-4039-833a-e2536ec4326b">
+  <producedTypes>
+    <refType typeId="1c61cfeb-7001-4279-bb58-55849d24cc3c" valueTypeId="cf3637df-83df-4fcd-b594-1f8d155daccc"/>
+    <listType typeId="48cb9d69-33b7-4972-8fcd-0318e84d2b61" valueTypeId="69950f52-939c-4990-ab03-1111b1bd4406"/>
+    <managerType typeId="85ee59d5-5951-44b8-9688-d51b09168c8b" valueTypeId="f6f6f996-e425-4a75-b835-beed8262f95b"/>
+  </producedTypes>
+  <name>ИнформационныеБазы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Информационные базы</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="a75fffb1-06d3-4aba-8d1e-48cd3809b156">
+    <name>Мандалорец</name>
+    <synonym>
+      <key>ru</key>
+      <value>Мандалорец</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="937bc126-dafe-4fc8-8b30-588c240c6b58">
+    <name>Гермес</name>
+    <synonym>
+      <key>ru</key>
+      <value>Гермес</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="29cab3c5-49b7-4796-9554-51386e768e12">
+    <name>Немезида</name>
+    <synonym>
+      <key>ru</key>
+      <value>Немезида</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="7c5d7647-32f4-4be6-9aea-f91e65fc9649">
+    <name>Инквизитор</name>
+    <synonym>
+      <key>ru</key>
+      <value>Инквизитор</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

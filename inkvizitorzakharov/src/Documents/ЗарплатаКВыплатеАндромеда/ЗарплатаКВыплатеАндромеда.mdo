@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="bc7591e2-6ffe-40a3-b9df-bf166aebc6fe">
+  <producedTypes>
+    <objectType typeId="fb187856-ee98-4062-ab0d-6bd061adb9fc" valueTypeId="94d6e5b3-f301-4227-a472-f1947fecbd79"/>
+    <refType typeId="96290854-1694-46c2-b29b-55d989682395" valueTypeId="5d1d6ab1-5fdd-434b-afef-7748db0f6aae"/>
+    <selectionType typeId="9fec310b-3a1c-44e0-85e3-5d3525130b28" valueTypeId="f1006f35-301e-4841-816d-6cabe58dfc8a"/>
+    <listType typeId="b5209fae-335b-4c63-bb3b-89a30cceeb0e" valueTypeId="3beebdbd-4e37-4732-932d-4b06b90de360"/>
+    <managerType typeId="a3a86fe2-c869-4e22-8df6-f2755178d770" valueTypeId="366c52f6-9f13-4208-9fea-f7f78eb8e136"/>
+  </producedTypes>
+  <name>ЗарплатаКВыплатеАндромеда</name>
+  <synonym>
+    <key>ru</key>
+    <value>Зарплата к выплате андромеда</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Document.ЗарплатаКВыплатеАндромеда.StandardAttribute.Number</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <numberType>String</numberType>
+  <numberLength>9</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <postInPrivilegedMode>true</postInPrivilegedMode>
+  <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
+  <attributes uuid="7ca70da0-b4a4-4049-8dd4-c5cc35bfe73a">
+    <name>ПериодРегистрации</name>
+    <synonym>
+      <key>ru</key>
+      <value>Период регистрации</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="58bc0c94-ea65-4fba-b516-3465d9153a62">
+    <name>Комментарий</name>
+    <synonym>
+      <key>ru</key>
+      <value>Комментарий</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>256</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue">
+      <value></value>
+    </fillValue>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="b30ca3d2-3355-4f80-bdb4-5be17ad342e9">
+    <name>Организация</name>
+    <synonym>
+      <key>ru</key>
+      <value>Организация</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Организации</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <tabularSections uuid="b19501a5-659e-45ae-89d0-d7af0f25f38b">
+    <producedTypes>
+      <objectType typeId="482c4896-975e-41c0-8203-6532c67c5484" valueTypeId="01f9c300-b985-42cd-8b85-28b989de5776"/>
+      <rowType typeId="01a5819e-a90b-4ccd-a8e6-21c23ec821cb" valueTypeId="9281c338-fca4-4f6c-b5c4-29064b4e964b"/>
+    </producedTypes>
+    <name>ОстатокПоРегистру</name>
+    <synonym>
+      <key>ru</key>
+      <value>Остаток по регистру</value>
+    </synonym>
+    <attributes uuid="b4aaee33-915f-4d7f-a01f-7a63419eec79">
+      <name>ПериодРегистрации</name>
+      <synonym>
+        <key>ru</key>
+        <value>Период регистрации</value>
+      </synonym>
+      <type>
+        <types>Date</types>
+        <dateQualifiers/>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="e6ba5fef-7a77-446a-aec2-8d96e9fd609e">
+      <name>ФизическоеЛицо</name>
+      <synonym>
+        <key>ru</key>
+        <value>Физическое лицо</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.ФизическиеЛица</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="033800c9-ec07-4d84-980a-c76011402a62">
+      <name>СуммаКВыплате</name>
+      <synonym>
+        <key>ru</key>
+        <value>Сумма к выплате</value>
+      </synonym>
+      <comment>Сумма в валюте взаиморасчетов</comment>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>15</precision>
+          <scale>2</scale>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+  </tabularSections>
+</mdclass:Document>

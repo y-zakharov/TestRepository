@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="170f8327-c1e4-43ee-b922-939e20f4fa57">
+  <name>СверкаДокументов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Сверка документов</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>Report.СверкаДанных</content>
+  <content>Report.СверкаПлатежныхПоручений</content>
+  <content>Report.СверкаПоступлений</content>
+  <content>Report.СверкаТребованийНакладных</content>
+  <content>Report.СверкаТребованийНакладныхПоНоменклатурно</content>
+  <content>Report.СверкаПеремещенийТоваров</content>
+  <content>Report.СверкаОтчетовПроизводстваЗаСмену</content>
+  <content>Report.СверкаСписанийТоваров</content>
+  <content>Report.СверкаКомплектацийСборокТоваров</content>
+  <content>Report.СверкаПеремещенийТоваровПоНоменклатуре</content>
+  <content>Report.СверкаРеализацийУТ_ЕРП</content>
+  <content>Document.СписаниеБДСНемезида</content>
+  <content>Document.ПоступлениеНаРСБухгалтерия</content>
+  <content>Document.ПоступлениеБДСНемезида</content>
+  <content>Document.СписаниеСРСБухгалтерия</content>
+  <content>Report.СверкаРеализацийУПП_УТ_ERP</content>
+  <content>Report.НоваяСверкаРеализаций</content>
+  <content>Report.СверкаОстатковНоменклатурыЕРП_БухСГН</content>
+  <content>Report.СверкаОстатковНоменклатурыНаСкладахERP_Мандалорец</content>
+  <subsystems>Гермес</subsystems>
+  <subsystems>Немезида</subsystems>
+  <subsystems>Мандалорец</subsystems>
+  <subsystems>НСИ</subsystems>
+  <subsystems>Бухгалтерии</subsystems>
+  <subsystems>Андромеда</subsystems>
+  <subsystems>Кассиопея</subsystems>
+  <subsystems>Ахерон</subsystems>
+</mdclass:Subsystem>

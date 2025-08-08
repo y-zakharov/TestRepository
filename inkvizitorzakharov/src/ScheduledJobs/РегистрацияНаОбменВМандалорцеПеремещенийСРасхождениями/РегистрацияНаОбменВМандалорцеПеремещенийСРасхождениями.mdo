@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:ScheduledJob xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="bddab556-492b-440f-9095-319191115b7a">
+  <name>РегистрацияНаОбменВМандалорцеПеремещенийСРасхождениями</name>
+  <synonym>
+    <key>ru</key>
+    <value>Регистрация на обмен в Мандалорце перемещений с расхождениями</value>
+  </synonym>
+  <methodName>CommonModule.КП_РегламентныеЗадания.РегистрацияНаОбменВМандалорцеПеремещенийСРасхождениями</methodName>
+  <description>Регистрация на обмен в Мандалорце перемещений с расхождениями</description>
+  <key>Регистрация на обмен в Мандалорце перемещений с расхождениями</key>
+  <predefined>true</predefined>
+  <restartCountOnFailure>3</restartCountOnFailure>
+  <restartIntervalOnFailure>10</restartIntervalOnFailure>
+</mdclass:ScheduledJob>

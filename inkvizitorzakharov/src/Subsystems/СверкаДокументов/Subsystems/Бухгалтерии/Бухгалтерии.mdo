@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="203d4dd3-e21d-4d7f-a592-9de9a8d15848">
+  <name>Бухгалтерии</name>
+  <synonym>
+    <key>ru</key>
+    <value>Бухгалтерии</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>Document.СписаниеСРСБухгалтерия</content>
+  <content>Document.ПоступлениеНаРСБухгалтерия</content>
+  <content>Document.ОстаткиНоменклатурыПоОрганизациямБухгалтерияСГН</content>
+  <content>Document.ОстаткиНоменклатурыПоОрганизациямБухгалтерияКП</content>
+  <content>Catalog.НоменклатураБухКП</content>
+  <parentSubsystem>Subsystem.СверкаДокументов</parentSubsystem>
+</mdclass:Subsystem>

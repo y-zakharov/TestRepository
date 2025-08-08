@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:ScheduledJob xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="be08bfdf-8e58-4d82-9324-cd991080dc80">
+  <name>КП_ОчисткаРегистров</name>
+  <synonym>
+    <key>ru</key>
+    <value>Очистка регистров</value>
+  </synonym>
+  <comment>Кузьминых 69965 26.07.2025</comment>
+  <methodName>CommonModule.КП_РегламентныеЗадания.КП_ОчисткаРегистров</methodName>
+  <description>Очистка регистров</description>
+  <key>Очистка регистров</key>
+  <predefined>true</predefined>
+  <restartCountOnFailure>3</restartCountOnFailure>
+  <restartIntervalOnFailure>10</restartIntervalOnFailure>
+</mdclass:ScheduledJob>
